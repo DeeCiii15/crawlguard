@@ -12,6 +12,7 @@ import { getProject } from "@/content/projects";
 import { ServiceAreaMap } from "@/components/ServiceAreaMap";
 import Image from "next/image";
 import { ImageViewer } from "@/components/ImageViewer";
+import { SectionLabel } from "@/components/SectionLabel";
 import { socialTags } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -46,8 +47,8 @@ export default function HomePage() {
               Waterproofing Services in Florence, SC
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/90">
-              CrawlGuard is a Florence waterproofing company. We stop moisture in the crawl
-              space before it reaches the floors, the framing, and the air in the house.
+              We stop moisture in the crawl space before it reaches the floors, the framing,
+              and the air in the house.
             </p>
             <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch">
               <Link
@@ -78,7 +79,7 @@ export default function HomePage() {
 
       <section id="categories" className="relative z-10 scroll-mt-28 overflow-x-hidden border-b border-brand-100 bg-white">
         <div className="container-x pt-12 text-center">
-          <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">Other services</h2>
+          <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">Other services</h2>
         </div>
         <CategoryBand hubs={SECONDARY_HUBS} />
       </section>
@@ -87,7 +88,8 @@ export default function HomePage() {
         <div className="container-x space-y-16 pt-16 pb-8">
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <div className="max-md:text-center">
-              <h2 id="about-heading" className="text-2xl font-bold text-brand-900 md:text-3xl">
+              <SectionLabel>About us</SectionLabel>
+              <h2 id="about-heading" className="mt-2 text-2xl font-bold text-brand-900 md:text-3xl">
                 Who we are
               </h2>
               <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
@@ -132,7 +134,7 @@ export default function HomePage() {
               <ImageViewer src="/about/van.png" alt="CrawlGuard service van" />
             </figure>
             <div className="order-1 max-md:text-center lg:order-2">
-              <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">What we do</h2>
+              <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">What we do</h2>
               <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
                 <p>
                   CrawlGuard treats crawl space moisture in Florence as a building problem. We seal
@@ -235,7 +237,7 @@ export default function HomePage() {
       <div className="section-fade-band section-fade-mist-white" aria-hidden />
       <div className="section-gap-white" aria-hidden />
 
-      <ServiceAreaMap />
+      <ServiceAreaMap sectionLabel />
 
       <div className="relative z-10 bg-white">
         <div className="container-x">

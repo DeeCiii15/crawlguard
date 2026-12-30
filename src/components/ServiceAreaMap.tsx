@@ -146,9 +146,20 @@ function MapCopy({
 }
 
 /** Zoomed full-bleed road map of CrawlGuard's core service corridor. */
-export function ServiceAreaMap({ directoryLink = true }: { directoryLink?: boolean }) {
+export function ServiceAreaMap({
+  directoryLink = true,
+  sectionLabel = false,
+}: {
+  directoryLink?: boolean;
+  sectionLabel?: boolean;
+}) {
   return (
     <section id="service-areas" aria-label="Areas we serve" className="relative isolate overflow-hidden bg-white">
+      {sectionLabel && (
+        <div className="container-x hidden pb-3 pt-8 md:block">
+          <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">Areas we serve</h2>
+        </div>
+      )}
       <div className="relative hidden md:block md:h-[38rem]">
         <RoadMap className="h-full w-full" pinScale={1.2} slice map={DESKTOP} />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-white to-transparent" aria-hidden />
@@ -162,9 +173,15 @@ export function ServiceAreaMap({ directoryLink = true }: { directoryLink?: boole
       </div>
 
       <div className="md:hidden">
-        <h2 className="container-x pb-3 pt-6 text-2xl font-bold text-brand-900">
-          Areas we serve
-        </h2>
+        {sectionLabel ? (
+          <h2 className="container-x pb-3 pt-6 text-sm font-semibold uppercase tracking-[0.18em] text-signal">
+            Areas we serve
+          </h2>
+        ) : (
+          <h2 className="container-x pb-3 pt-6 text-2xl font-bold text-brand-900">
+            Areas we serve
+          </h2>
+        )}
         <div className="relative">
           <RoadMap className="block h-auto w-full" pinScale={1.85} map={MOBILE} />
           <div className="pointer-events-none absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-white to-transparent" aria-hidden />

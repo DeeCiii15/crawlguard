@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Photo } from "./Photo";
+import { SectionLabel } from "./SectionLabel";
 
 const PAIRS = [
   {
@@ -117,17 +118,14 @@ export function GetInspired() {
       <span id="inspired" className="sr-only scroll-mt-28" />
       <span id="get-inspired" className="sr-only scroll-mt-28" />
       <div className="container-x flex flex-wrap items-end justify-between gap-4 max-md:items-baseline max-md:gap-x-3 max-md:text-left">
-        <div className="max-md:contents">
-          <h2 id="inspired-heading" className="scroll-mt-28 text-2xl font-bold text-brand-900 md:text-3xl">
-            Our work
+        <div>
+          <SectionLabel>Projects</SectionLabel>
+          <h2 id="inspired-heading" className="mt-2 scroll-mt-28 text-2xl font-bold text-brand-900 md:text-3xl">
+            Jobs we&apos;ve done
           </h2>
-          <Link href="/projects" className="text-sm font-semibold text-brand-600 hover:text-signal-dark md:hidden">
-            View projects
-          </Link>
-          <p className="mt-1 text-brand-800/85 max-md:basis-full">Projects we&apos;re proud of</p>
         </div>
-        <Link href="/projects" className="hidden text-sm font-semibold text-brand-600 hover:text-signal-dark md:inline">
-          View the projects →
+        <Link href="/projects" className="text-sm font-semibold text-brand-900 hover:text-brand-700">
+          View projects
         </Link>
       </div>
 
