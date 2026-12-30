@@ -59,10 +59,10 @@ async function ProjectsByServiceContent({
   return (
     <>
     <PageHero image={serviceHero(service.slug)}>
-      <nav aria-label="Breadcrumb" className="text-sm text-white/80">
+      <nav aria-label="Breadcrumb" className="text-sm text-white/80 max-md:hidden">
         <Link href="/projects" className="hover:text-white">Projects</Link> / {service.name}
       </nav>
-      <h1 className="mt-3 text-3xl font-extrabold text-white md:text-4xl">
+      <h1 className="text-3xl font-extrabold text-white md:mt-3 md:text-4xl">
         {service.name} Projects
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-white/90">

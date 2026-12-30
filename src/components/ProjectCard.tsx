@@ -23,6 +23,7 @@ export function ProjectCard({
         shot={cover?.shot}
         aspect="aspect-[16/10]"
         compact
+        zoomable={false}
         className="rounded-none"
       />
       <div className="flex flex-1 flex-col p-5">

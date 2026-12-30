@@ -61,7 +61,7 @@ async function ServiceCategoryContent({
     <>
       <PageHero image={CATEGORY_HEROES[hub.page.slug] ?? "/heroes/drainage.jpg"}>
         <div>
-          <nav aria-label="Breadcrumb" className="text-sm text-brand-100/80">
+          <nav aria-label="Breadcrumb" className="text-sm text-brand-100/80 max-md:hidden">
             <Link href="/" className="hover:text-white">
               Home
             </Link>
@@ -72,7 +72,7 @@ async function ServiceCategoryContent({
             {" / "}
             {hub.label}
           </nav>
-          <p className="mt-4 text-sm font-semibold uppercase tracking-[0.18em] text-signal">
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-signal md:mt-4">
             {hub.gbpName}
           </p>
           <h1 className="mt-3 max-w-3xl text-3xl font-extrabold leading-tight md:text-5xl">

@@ -68,7 +68,7 @@ async function ProjectContent({
 
       <PageHero image={serviceHero(project.services[0])}>
         <div>
-          <nav aria-label="Breadcrumb" className="text-sm text-brand-100/80">
+          <nav aria-label="Breadcrumb" className="text-sm text-brand-100/80 max-md:hidden">
             <Link href="/projects" className="hover:text-white">Projects</Link>
             {primary && (
               <>
@@ -79,7 +79,7 @@ async function ProjectContent({
               </>
             )}
           </nav>
-          <header className="mt-6 grid gap-6 md:grid-cols-3 md:items-end">
+          <header className="grid gap-6 md:mt-6 md:grid-cols-3 md:items-end">
             <div className="md:col-span-2">
               <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">{project.title}</h1>
               <p className="mt-4 max-w-2xl text-lg leading-relaxed text-brand-100">{project.summary}</p>

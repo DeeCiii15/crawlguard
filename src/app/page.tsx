@@ -11,6 +11,7 @@ import { HeroBackdrop } from "@/components/HeroBackdrop";
 import { getProject } from "@/content/projects";
 import { ServiceAreaMap } from "@/components/ServiceAreaMap";
 import Image from "next/image";
+import { ImageViewer } from "@/components/ImageViewer";
 import { socialTags } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -41,10 +42,7 @@ export default function HomePage() {
         />
         <div className="container-x relative py-12 sm:py-20 md:py-28">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/80">
-              Waterproofing service · Florence, SC
-            </p>
-            <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">
+            <h1 className="text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">
               Waterproofing Services in Florence, SC
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/90">
@@ -70,8 +68,10 @@ export default function HomePage() {
       </section>
 
       <section id="waterproofing" className="relative z-10 scroll-mt-28 border-b border-brand-100 bg-white">
-        <h2 className="sr-only">Waterproofing services</h2>
         <div className="container-x pb-10 pt-8 lg:pb-4 lg:pt-0">
+          <p className="mb-6 text-center text-sm font-semibold uppercase tracking-[0.18em] text-signal-dark md:sr-only md:mb-0">
+            Waterproofing services
+          </p>
           <WaterproofingCircles services={waterproofing} />
         </div>
       </section>
@@ -129,6 +129,7 @@ export default function HomePage() {
                 sizes="(min-width: 1024px) 36rem, 100vw"
                 className="object-contain object-left"
               />
+              <ImageViewer src="/about/van.png" alt="CrawlGuard service van" />
             </figure>
             <div className="order-1 max-md:text-center lg:order-2">
               <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">What we do</h2>

@@ -148,6 +148,7 @@ export function GetInspired() {
                   label="Before"
                   aspect="aspect-[4/3]"
                   compact
+                  zoomable={false}
                   shadowClass="shadow-[0_4px_10px_rgba(16,16,16,0.12)]"
                 />
                 <Photo
@@ -156,6 +157,7 @@ export function GetInspired() {
                   label="After"
                   aspect="aspect-[4/3]"
                   compact
+                  zoomable={false}
                   shadowClass="shadow-[0_4px_10px_rgba(16,16,16,0.12)]"
                 />
               </div>

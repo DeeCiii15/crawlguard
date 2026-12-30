@@ -79,7 +79,7 @@ export function Cta({
       <div className="relative">
         <h2 className="max-w-2xl text-2xl font-bold md:text-3xl">{title}</h2>
         <p className={`mt-3 max-w-2xl ${photo ? "text-white/90" : "text-brand-100"}`}>{body}</p>
-        <div className="mt-6 flex flex-wrap gap-3">
+        <div className="mt-6 flex flex-wrap gap-3 max-md:justify-center">
           <Link
             href="/schedule-inspection"
             className="rounded-lg bg-signal px-6 py-3 font-semibold text-white transition hover:bg-signal-dark"

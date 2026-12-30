@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ImageViewer } from "./ImageViewer";
 
 /**
  * Photo slot. With `src` it renders the real image (put files under /public).
@@ -15,6 +16,7 @@ export function Photo({
   label,
   labelClassName = "",
   shadowClass = "shadow-lg",
+  zoomable = true,
 }: {
   shot?: string;
   src?: string;
@@ -29,6 +31,8 @@ export function Photo({
   labelClassName?: string;
   /** Shadow utility. Pass a tighter value when neighboring photos sit close together. */
   shadowClass?: string;
+  /** Mobile tap-to-zoom. Turn off when the photo sits inside a link. */
+  zoomable?: boolean;
 }) {
   if (src) {
     return (
@@ -43,10 +47,11 @@ export function Photo({
           className="object-cover"
         />
         {label && (
-          <span className={`absolute left-3 top-3 rounded-full bg-brand-950/80 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white ${labelClassName}`}>
+          <span className={`pointer-events-none absolute left-3 top-3 z-[2] rounded-full bg-brand-950/80 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white ${labelClassName}`}>
             {label}
           </span>
         )}
+        {zoomable && <ImageViewer src={src} alt={alt ?? ""} />}
       </figure>
     );
   }

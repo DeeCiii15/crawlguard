@@ -78,11 +78,11 @@ async function ServiceContent({
       {/* Hero */}
       <PageHero image={serviceHero(service.slug)}>
         <div>
-          <nav aria-label="Breadcrumb" className="text-sm text-brand-100/80">
+          <nav aria-label="Breadcrumb" className="text-sm text-brand-100/80 max-md:hidden">
             <Link href="/" className="hover:text-white">Home</Link> /{" "}
             <Link href={parent.href} className="hover:text-white">{parent.label}</Link>
           </nav>
-          <h1 className="mt-4 max-w-3xl text-3xl font-extrabold leading-tight md:text-5xl">
+          <h1 className="max-w-3xl text-3xl font-extrabold leading-tight md:mt-4 md:text-5xl">
             {service.h1}
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-brand-100">{service.lede}</p>
@@ -128,9 +128,9 @@ async function ServiceContent({
             {service.signs.length > 0 && (
               <div className="mt-6">
                 <h3 className="font-bold text-brand-900">{service.signsHeading}</h3>
-                <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                <ul className="mt-3 grid gap-2 text-left sm:grid-cols-2">
                   {service.signs.map((sign) => (
-                    <li key={sign} className="flex gap-2 text-sm text-brand-800 max-md:justify-center">
+                    <li key={sign} className="flex gap-2 text-left text-sm text-brand-800">
                       <span aria-hidden className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-signal" />
                       {sign}
                     </li>
@@ -139,16 +139,16 @@ async function ServiceContent({
               </div>
             )}
 
-            <div className="mt-8">
+            <div className="mt-8 max-md:text-left">
               <h3 className="text-lg font-bold text-brand-900">What&apos;s included</h3>
               <ul className="mt-4 space-y-5">
                 {service.steps.map((step) => (
                   <li key={step.title}>
-                    <p className="flex items-center gap-2 font-semibold text-brand-900 max-md:justify-center">
+                    <p className="flex items-center gap-2 font-semibold text-brand-900">
                       <span aria-hidden className="h-2 w-2 shrink-0 rounded-full bg-signal" />
                       {step.title}
                     </p>
-                    <p className="mt-1 pl-4 leading-relaxed text-brand-800/90 max-md:pl-0">{step.body}</p>
+                    <p className="mt-1 pl-4 text-left leading-relaxed text-brand-800/90">{step.body}</p>
                   </li>
                 ))}
               </ul>

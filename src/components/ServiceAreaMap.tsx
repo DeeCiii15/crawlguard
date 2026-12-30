@@ -167,6 +167,8 @@ export function ServiceAreaMap({ directoryLink = true }: { directoryLink?: boole
         </h2>
         <div className="relative">
           <RoadMap className="block h-auto w-full" pinScale={1.85} map={MOBILE} />
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-white to-transparent" aria-hidden />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-white via-white/70 to-transparent" aria-hidden />
           <p className="absolute bottom-1.5 right-2 z-10 text-[9px] text-brand-800/70">
             Map data © OpenStreetMap contributors
           </p>

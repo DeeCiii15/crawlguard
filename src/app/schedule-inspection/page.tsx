@@ -30,7 +30,7 @@ export default function ScheduleInspectionPage() {
         </p>
       </PageHero>
       <div className="container-x grid gap-12 py-14 md:grid-cols-5">
-        <div className="max-md:text-center md:col-span-2">
+        <div className="order-2 max-md:text-center md:order-1 md:col-span-2">
           <h2 className="text-2xl font-bold text-brand-900">How to reach us</h2>
           <p className="mt-4 text-brand-800/90">Prefer to talk? Call us:</p>
           <a
@@ -55,7 +55,7 @@ export default function ScheduleInspectionPage() {
             Based in Florence, SC. Serving the Pee Dee, Columbia, and Myrtle Beach areas.
           </p>
         </div>
-        <div className="md:col-span-3">
+        <div className="order-1 md:order-2 md:col-span-3">
           <h2 className="mb-4 text-2xl font-bold text-brand-900 max-md:text-center">Request an inspection</h2>
           <InspectionForm />
         </div>
