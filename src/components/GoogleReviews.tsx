@@ -12,9 +12,34 @@ import { SITE } from "@/lib/site";
  */
 export function GoogleReviews() {
   const { elfsightId, iframeUrl, profileUrl, writeReviewUrl } = SITE.reviews;
+  const reviewButtons = (
+    <>
+      {profileUrl && (
+        <a
+          href={profileUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-lg border border-brand-600 px-5 py-2.5 text-center text-sm font-semibold text-brand-700 transition hover:bg-brand-50"
+        >
+          Read all reviews on Google
+        </a>
+      )}
+      {writeReviewUrl && (
+        <a
+          href={writeReviewUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-lg bg-brand-900 px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-brand-800"
+        >
+          Leave a review
+        </a>
+      )}
+    </>
+  );
+
   return (
     <section id="reviews" aria-labelledby="reviews-heading" className="relative scroll-mt-20 bg-mist">
-      <div className="container-x pt-8 pb-6">
+      <div className="container-x pt-8 pb-6 max-md:pt-3">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-signal-dark">
@@ -24,31 +49,10 @@ export function GoogleReviews() {
               What homeowners say about CrawlGuard
             </h2>
           </div>
-          <div className="flex flex-wrap gap-3">
-            {profileUrl && (
-              <a
-                href={profileUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg border border-brand-600 px-5 py-2.5 text-sm font-semibold text-brand-700 transition hover:bg-brand-50"
-              >
-                Read all reviews on Google
-              </a>
-            )}
-            {writeReviewUrl && (
-              <a
-                href={writeReviewUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg bg-brand-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-800"
-              >
-                Leave a review
-              </a>
-            )}
-          </div>
+          <div className="hidden flex-wrap gap-3 md:flex">{reviewButtons}</div>
         </div>
 
-        <div className="mt-8">
+        <div className="mt-8 max-md:mt-5">
           {elfsightId ? (
             <>
               <Script src="https://static.elfsight.com/platform/platform.js" strategy="lazyOnload" />
@@ -62,9 +66,12 @@ export function GoogleReviews() {
               className="h-[28rem] w-full rounded-2xl border-0 bg-white"
             />
           ) : (
-            <ul className="grid gap-4 md:grid-cols-2">
+            <ul className="grid gap-4 md:grid-cols-2 max-md:flex max-md:snap-x max-md:snap-mandatory max-md:gap-4 max-md:overflow-x-auto max-md:pb-1">
               {GOOGLE_REVIEWS.map((review) => (
-                <li key={review.name} className="rounded-2xl bg-white p-6 shadow-sm">
+                <li
+                  key={review.name}
+                  className="rounded-2xl bg-white p-6 shadow-sm max-md:w-[min(20rem,82%)] max-md:shrink-0 max-md:snap-start"
+                >
                   <p className="text-signal" aria-label={`${review.rating} stars`}>
                     {"★".repeat(review.rating)}
                   </p>
@@ -78,6 +85,8 @@ export function GoogleReviews() {
             </ul>
           )}
         </div>
+
+        <div className="mt-5 grid grid-cols-2 items-stretch gap-3 md:hidden">{reviewButtons}</div>
       </div>
     </section>
   );

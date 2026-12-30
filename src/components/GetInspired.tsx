@@ -110,7 +110,7 @@ export function GetInspired() {
   return (
     <section
       id="our-work"
-      className="relative z-10 scroll-mt-28 bg-white py-8"
+      className="relative z-10 scroll-mt-28 bg-white py-8 max-md:pb-3"
       aria-labelledby="inspired-heading"
     >
       {/* Legacy anchors from the previous "Get inspired" name. */}
@@ -128,7 +128,7 @@ export function GetInspired() {
         </Link>
       </div>
 
-      <div className="marquee-band mt-8 py-5">
+      <div className="marquee-band mt-8 py-5 max-md:mt-3 max-md:pt-1 max-md:pb-3">
         <div className="marquee-track gap-8 px-6">
           {strip.map((pair, index) => (
             <Link

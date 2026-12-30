@@ -7,7 +7,28 @@ import { MARKETS, marketHref } from "@/content/markets";
 export function Footer() {
   return (
     <footer className="relative z-10 bg-brand-950 text-brand-100">
-      <div className="container-x grid gap-10 py-14 md:grid-cols-4">
+      <div className="container-x flex flex-col items-center py-12 text-center md:hidden">
+        <Link href="/" aria-label={SITE.name} className="inline-block rounded-lg bg-white px-3 py-2">
+          <Image src="/logo-nav.png" alt={SITE.name} width={271} height={190} className="h-20 w-auto" />
+        </Link>
+        <p className="mt-4 max-w-sm text-sm">
+          Serving Florence, SC and the Pee Dee, with projects across the Columbia and Myrtle
+          Beach areas.
+        </p>
+        <a
+          href={`tel:${SITE.phone.tel}`}
+          className="mt-4 text-lg font-semibold text-white"
+        >
+          {SITE.phone.display}
+        </a>
+        <a
+          href={`mailto:${SITE.email.address}`}
+          className="mt-2 text-base font-semibold text-white"
+        >
+          {SITE.email.address}
+        </a>
+      </div>
+      <div className="container-x hidden gap-10 py-14 md:grid md:grid-cols-4">
         <div className="md:col-span-1">
           <Link href="/" aria-label={SITE.name} className="inline-block rounded-lg bg-white px-3 py-2">
             <Image src="/logo-nav.png" alt={SITE.name} width={271} height={190} className="h-20 w-auto" />

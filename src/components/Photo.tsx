@@ -13,6 +13,7 @@ export function Photo({
   aspect = "aspect-[4/3]",
   compact = false,
   label,
+  labelClassName = "",
   shadowClass = "shadow-lg",
 }: {
   shot?: string;
@@ -24,6 +25,8 @@ export function Photo({
   compact?: boolean;
   /** Optional Before/During/After tag. */
   label?: string;
+  /** Extra classes on the Before/During/After tag. */
+  labelClassName?: string;
   /** Shadow utility. Pass a tighter value when neighboring photos sit close together. */
   shadowClass?: string;
 }) {
@@ -40,7 +43,7 @@ export function Photo({
           className="object-cover"
         />
         {label && (
-          <span className="absolute left-3 top-3 rounded-full bg-brand-950/80 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
+          <span className={`absolute left-3 top-3 rounded-full bg-brand-950/80 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white ${labelClassName}`}>
             {label}
           </span>
         )}
@@ -66,7 +69,7 @@ export function Photo({
         <path d="M22 16l4-7h12l4 7" />
       </svg>
       {label && (
-        <span className="absolute left-3 top-3 rounded-full bg-brand-950/80 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
+        <span className={`absolute left-3 top-3 rounded-full bg-brand-950/80 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white ${labelClassName}`}>
           {label}
         </span>
       )}

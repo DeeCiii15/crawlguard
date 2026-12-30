@@ -35,8 +35,13 @@ function PhotoButton({ src, size }: { src: string; size: string }) {
 export function WaterproofingCircles({ services }: { services: readonly Service[] }) {
   return (
     <ul className="relative z-10 grid grid-cols-2 justify-items-center gap-x-3 gap-y-8 sm:grid-cols-4 lg:-mt-[5.5rem] lg:grid-cols-7">
-      {services.map((service) => (
-        <li key={service.slug} className="w-full max-w-40">
+      {services.map((service, index) => (
+        <li
+          key={service.slug}
+          className={`w-full max-w-40 ${
+            index === services.length - 1 ? "max-sm:col-span-2 max-sm:justify-self-center" : ""
+          }`}
+        >
           <Link
             href={`/services/${service.slug}`}
             className="group flex flex-col items-center text-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal"

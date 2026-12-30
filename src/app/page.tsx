@@ -86,7 +86,7 @@ export default function HomePage() {
       <section id="about" aria-labelledby="about-heading" className="relative z-10 scroll-mt-28 bg-white">
         <div className="container-x space-y-16 pt-16 pb-8">
           <div className="grid items-center gap-10 lg:grid-cols-2">
-            <div>
+            <div className="max-md:text-center">
               <h2 id="about-heading" className="text-2xl font-bold text-brand-900 md:text-3xl">
                 Who we are
               </h2>
@@ -130,7 +130,7 @@ export default function HomePage() {
                 className="object-contain object-left"
               />
             </figure>
-            <div className="order-1 lg:order-2">
+            <div className="order-1 max-md:text-center lg:order-2">
               <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">What we do</h2>
               <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
                 <p>
@@ -160,20 +160,26 @@ export default function HomePage() {
         <>
         <div className="section-fade-band section-fade-white-mist" aria-hidden />
         <section aria-labelledby="featured-heading" className="relative z-10 bg-mist">
-          <div className="container-x grid items-center gap-10 pt-8 pb-10 lg:grid-cols-5">
+          <div className="container-x pt-8 md:hidden">
+            <p className="mb-4 text-center text-sm font-semibold uppercase tracking-[0.18em] text-signal">
+              Featured project in {featured.town}
+            </p>
+          </div>
+          <div className="container-x grid items-center gap-10 pb-10 md:pt-8 lg:grid-cols-5">
             <Photo
               aspect="aspect-[4/3] lg:aspect-[5/4]"
               className="lg:col-span-3"
               src={featured.photos[0]?.src}
               label={featured.photos[0]?.label}
+              labelClassName="max-md:hidden"
               shot={featured.photos[0]?.shot}
               alt={featured.photos[0]?.alt}
             />
             <div className="lg:col-span-2">
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">
+              <p className="hidden text-sm font-semibold uppercase tracking-[0.18em] text-signal md:block">
                 Featured project
               </p>
-              <h2 id="featured-heading" className="mt-3 text-3xl font-bold text-brand-900 md:text-4xl">
+              <h2 id="featured-heading" className="mt-3 hidden text-3xl font-bold text-brand-900 md:block md:text-4xl">
                 {featured.town}
               </h2>
               <div className="mt-5 space-y-4 text-base leading-relaxed text-brand-800/95 md:text-lg">
@@ -220,7 +226,7 @@ export default function HomePage() {
       )}
 
       <GetInspired />
-      <div className="section-fade-band section-fade-white-mist" aria-hidden />
+      <div className="section-fade-band section-fade-white-mist max-md:h-3" aria-hidden />
       <div className="relative z-10">
         <GoogleReviews />
       </div>
