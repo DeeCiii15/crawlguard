@@ -101,7 +101,7 @@ export function CategoryBand({ hubs }: { hubs: readonly Hub[] }) {
 
   return (
     <div className="container-x py-10">
-      <ul ref={band} className="grid gap-4 md:grid-cols-2 md:gap-6">
+      <ul ref={band} className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6">
         {hubs.map((hub, index) => (
           <li
             key={hub.id}

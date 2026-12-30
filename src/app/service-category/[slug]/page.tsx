@@ -79,7 +79,7 @@ async function ServiceCategoryContent({
             {hub.page.h1}
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-brand-100">{hub.page.lede}</p>
-          <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch max-md:justify-center">
+          <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch">
             <Link
               href="/schedule-inspection"
               className="inline-flex items-center justify-center rounded-lg bg-signal px-6 py-3.5 text-center font-semibold text-white transition hover:bg-signal-dark max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"

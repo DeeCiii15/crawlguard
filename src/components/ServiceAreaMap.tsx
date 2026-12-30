@@ -108,7 +108,15 @@ function RoadMap({
   );
 }
 
-function MapCopy({ compact = false, directoryLink = true }: { compact?: boolean; directoryLink?: boolean }) {
+function MapCopy({
+  compact = false,
+  directoryLink = true,
+  headingId,
+}: {
+  compact?: boolean;
+  directoryLink?: boolean;
+  headingId?: string;
+}) {
   return (
     <div className={`relative mx-auto text-center ${compact ? "max-w-[15.5rem] px-2 py-2" : "max-w-md px-4 py-5"}`}>
       <div
@@ -118,7 +126,7 @@ function MapCopy({ compact = false, directoryLink = true }: { compact?: boolean;
         aria-hidden
       />
       <h2
-        id="areas-heading"
+        id={headingId}
         className={`relative font-bold leading-snug text-brand-900 ${compact ? "text-[0.95rem]" : "text-xl md:text-2xl"}`}
       >
         We proudly serve Florence, Richland, and Horry counties and the surrounding Pee Dee area.
@@ -140,13 +148,13 @@ function MapCopy({ compact = false, directoryLink = true }: { compact?: boolean;
 /** Zoomed full-bleed road map of CrawlGuard's core service corridor. */
 export function ServiceAreaMap({ directoryLink = true }: { directoryLink?: boolean }) {
   return (
-    <section id="service-areas" aria-labelledby="areas-heading" className="relative isolate overflow-hidden bg-white">
+    <section id="service-areas" aria-label="Areas we serve" className="relative isolate overflow-hidden bg-white">
       <div className="relative hidden md:block md:h-[38rem]">
         <RoadMap className="h-full w-full" pinScale={1.2} slice map={DESKTOP} />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-white to-transparent" aria-hidden />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-white via-white/70 to-transparent" aria-hidden />
         <div className="absolute left-[51%] top-[54%] z-10 w-[min(28rem,40%)] -translate-x-1/2 -translate-y-1/2">
-          <MapCopy directoryLink={directoryLink} />
+          <MapCopy directoryLink={directoryLink} headingId="areas-heading" />
         </div>
         <p className="absolute bottom-3 right-5 z-10 text-[11px] text-brand-800/70">
           Map data © OpenStreetMap contributors
@@ -154,13 +162,11 @@ export function ServiceAreaMap({ directoryLink = true }: { directoryLink?: boole
       </div>
 
       <div className="md:hidden">
+        <h2 className="container-x pb-3 pt-6 text-2xl font-bold text-brand-900">
+          Areas we serve
+        </h2>
         <div className="relative">
           <RoadMap className="block h-auto w-full" pinScale={1.85} map={MOBILE} />
-          <div className="pointer-events-none absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-white to-transparent" aria-hidden />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-white via-white/70 to-transparent" aria-hidden />
-          <div className="absolute left-[46%] top-[66%] z-10 w-[min(13.25rem,62%)] -translate-x-1/2 -translate-y-1/2">
-            <MapCopy compact directoryLink={false} />
-          </div>
           <p className="absolute bottom-1.5 right-2 z-10 text-[9px] text-brand-800/70">
             Map data © OpenStreetMap contributors
           </p>

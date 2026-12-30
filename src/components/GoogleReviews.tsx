@@ -71,7 +71,7 @@ export function GoogleReviews() {
               {GOOGLE_REVIEWS.map((review) => (
                 <li
                   key={review.name}
-                  className="rounded-2xl bg-white p-6 text-left shadow-sm max-md:w-[calc(100%-1.75rem)] max-md:shrink-0 max-md:snap-start max-md:text-center"
+                  className="rounded-2xl bg-white p-6 text-left shadow-sm max-md:w-[min(20rem,78%)] max-md:shrink-0 max-md:snap-start"
                 >
                   <p className="text-signal" aria-label={`${review.rating} stars`}>
                     {"★".repeat(review.rating)}

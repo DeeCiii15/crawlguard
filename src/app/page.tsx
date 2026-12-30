@@ -40,7 +40,7 @@ export default function HomePage() {
           aria-hidden
         />
         <div className="container-x relative py-12 sm:py-20 md:py-28">
-          <div className="max-w-2xl max-md:mx-auto max-md:text-center">
+          <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/80">
               Waterproofing service · Florence, SC
             </p>
@@ -51,7 +51,7 @@ export default function HomePage() {
               CrawlGuard is a Florence waterproofing company. We stop moisture in the crawl
               space before it reaches the floors, the framing, and the air in the house.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch max-md:justify-center">
+            <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch">
               <Link
                 href="/schedule-inspection"
                 className="inline-flex items-center justify-center rounded-lg bg-signal px-6 py-3.5 text-center font-semibold text-white shadow-lg transition hover:bg-signal-dark max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"
@@ -206,16 +206,16 @@ export default function HomePage() {
           {stills.length > 0 && (
             <div className="container-x grid grid-cols-3 gap-2 pb-8 sm:gap-4">
               {stills.map((photo) => (
-                <div key={photo.caption} className="overflow-hidden rounded-2xl border border-black/15 bg-white shadow-lg">
+                <div key={photo.caption} className="overflow-hidden rounded-2xl border border-black/15 bg-white shadow-lg max-md:aspect-[4/3]">
                   <Photo
-                    aspect="aspect-[4/3]"
+                    aspect="aspect-[4/3] max-md:aspect-auto max-md:h-full"
                     className="rounded-none"
                     src={photo.src}
                     label={photo.label}
                     shot={photo.shot}
                     alt={photo.alt}
                   />
-                  <p className="px-2 py-2 text-center text-[11px] font-semibold text-brand-900 sm:px-4 sm:py-3 sm:text-left sm:text-sm">{photo.caption}</p>
+                  <p className="px-2 py-2 text-center text-[11px] font-semibold text-brand-900 max-md:hidden sm:px-4 sm:py-3 sm:text-left sm:text-sm">{photo.caption}</p>
                 </div>
               ))}
             </div>
