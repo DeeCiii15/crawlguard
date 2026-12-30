@@ -1,0 +1,49 @@
+{
+  "order": 2,
+  "slug": "sample-encapsulation-florence",
+  "title": "Crawl Space Encapsulation and Dehumidifier in Florence",
+  "town": "Florence",
+  "market": "florence-sc",
+  "services": [
+    "crawl-space-encapsulation",
+    "crawl-space-dehumidifier-installation"
+  ],
+  "summary": "[Sample] One or two sentences on what the homeowner needed and what was done.",
+  "problem": "[Sample] Describe what the homeowner noticed (smell, floors, water, humidity) and what the inspection found.",
+  "work": [
+    "[Sample] List what was installed or repaired, in plain language.",
+    "[Sample] Mention anything notable about the home or the conditions."
+  ],
+  "result": "[Sample] Describe the outcome: conditions after the work, what the homeowner noticed, and any monitoring or follow-up.",
+  "placeholder": true,
+  "photos": [
+    {
+      "file": "before.jpg",
+      "label": "Before",
+      "alt": "Sample stand-in: Crawl Space Encapsulation",
+      "caption": "Before: what we found",
+      "shot": "BEFORE: the problem area before any work began (Crawl Space Encapsulation)."
+    },
+    {
+      "file": "during.jpg",
+      "label": "During",
+      "alt": "Sample stand-in: Crawl Space Encapsulation in progress",
+      "caption": "During: installation",
+      "shot": "DURING: the crew mid-install, close enough to show the technique and materials."
+    },
+    {
+      "file": "after.jpg",
+      "label": "After",
+      "alt": "Sample stand-in: finished Crawl Space Encapsulation",
+      "caption": "After: finished system",
+      "shot": "AFTER: the same view as the \"before\" photo, completed. Include a meter reading if relevant."
+    },
+    {
+      "file": "detail.jpg",
+      "label": "After",
+      "alt": "Sample stand-in: Crawl Space Encapsulation detail",
+      "caption": "Detail",
+      "shot": "DETAIL: a close-up of seams, connections, or equipment that shows the quality of the work."
+    }
+  ]
+}

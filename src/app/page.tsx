@@ -1,69 +1,240 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SITE } from "@/lib/site";
+import { PRIMARY_HUB, SECONDARY_HUBS, servicesIn } from "@/content/categories";
+import { CategoryBand, WaterproofingCircles } from "@/components/ServiceCircles";
+import { Photo } from "@/components/Photo";
+import { GetInspired } from "@/components/GetInspired";
+import { GoogleReviews } from "@/components/GoogleReviews";
+import { Cta } from "@/components/Cta";
+import { HeroBackdrop } from "@/components/HeroBackdrop";
+import { getProject } from "@/content/projects";
+import { ServiceAreaMap } from "@/components/ServiceAreaMap";
 import Image from "next/image";
+import { socialTags } from "@/lib/seo";
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: { absolute: "Waterproofing Services in Florence, SC | CrawlGuard" },
+  description:
+    "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage and foundation repair are separate services.",
+  alternates: { canonical: "/" },
+  ...socialTags({
+    title: "Waterproofing Services in Florence, SC | CrawlGuard",
+    description:
+      "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage and foundation repair are separate services.",
+    path: "/",
+  }),
+};
+
+export default function HomePage() {
+  const waterproofing = servicesIn(PRIMARY_HUB);
+  const featured = getProject("sample-full-scope-florence");
+  const stills = featured?.photos.slice(1, 4) ?? [];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <>
+      <HeroBackdrop />
+      <section id="hero" className="relative z-10 isolate overflow-hidden text-white">
+        <div
+          className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/25"
+          aria-hidden
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+        <div className="container-x relative py-12 sm:py-20 md:py-28">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/80">
+              Waterproofing service · Florence, SC
+            </p>
+            <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">
+              Waterproofing Services in Florence, SC
+            </h1>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/90">
+              CrawlGuard is a Florence waterproofing company. We stop moisture in the crawl
+              space before it reaches the floors, the framing, and the air in the house.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link
+                href="/schedule-inspection"
+                className="rounded-lg bg-signal px-6 py-3.5 font-semibold text-white shadow-lg transition hover:bg-signal-dark"
+              >
+                Schedule an Inspection
+              </Link>
+              <a
+                href={`tel:${SITE.phone.tel}`}
+                className="rounded-lg border border-white/40 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
+              >
+                Call {SITE.phone.display}
+              </a>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
+      </section>
+
+      <section id="waterproofing" className="relative z-10 scroll-mt-28 border-b border-brand-100 bg-white">
+        <h2 className="sr-only">Waterproofing services</h2>
+        <div className="container-x pb-10 pt-8 lg:pb-4 lg:pt-0">
+          <WaterproofingCircles services={waterproofing} />
+        </div>
+      </section>
+
+      <section id="categories" className="relative z-10 scroll-mt-28 overflow-x-hidden border-b border-brand-100 bg-white">
+        <div className="container-x pt-12 text-center">
+          <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">Other services</h2>
+        </div>
+        <CategoryBand hubs={SECONDARY_HUBS} />
+      </section>
+
+      <section id="about" aria-labelledby="about-heading" className="relative z-10 scroll-mt-28 bg-white">
+        <div className="container-x space-y-16 pt-16 pb-8">
+          <div className="grid items-center gap-10 lg:grid-cols-2">
+            <div>
+              <h2 id="about-heading" className="text-2xl font-bold text-brand-900 md:text-3xl">
+                Who we are
+              </h2>
+              <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
+                <p>
+                  CrawlGuard grew out of custom home construction. Building houses from the ground up
+                  made one thing clear: what happens underneath a home affects everything above it.
+                  Foundations, footings, floor systems, drainage, framing, and moisture control all
+                  work together. That understanding is what led to CrawlGuard.
+                </p>
+                <p>
+                  Most homeowners never think about the crawl space until something shows up in the
+                  house. A musty smell. Floors that feel uneven. Humidity that keeps climbing. Wood
+                  that starts to soften. Water after a storm. By then the problem has often been
+                  developing for years. Homeowners deserve to understand why it exists, and what can
+                  be done about it.
+                </p>
+                <p>
+                  A crawl space is not a separate room under the house. It is tied to the foundation,
+                  the floor system, the drainage, the plumbing, the HVAC, the air upstairs, and the
+                  framing. When one of those is off, the rest of the house feels it. CrawlGuard was
+                  built to look at that whole system, explain what is actually happening, and protect
+                  the home from the ground up.
+                </p>
+              </div>
+            </div>
+            <figure className="flex aspect-[4/3] items-center justify-center rounded-2xl border border-black/15 bg-mist shadow-lg">
+              <figcaption className="px-6 text-center text-sm font-semibold uppercase tracking-[0.16em] text-brand-700">
+                Owner photo to be added
+              </figcaption>
+            </figure>
+          </div>
+
+          <div className="grid items-center gap-10 lg:grid-cols-2">
+            <figure className="relative order-2 aspect-[16/10] lg:order-1">
+              <Image
+                src="/about/van.png"
+                alt="CrawlGuard service van"
+                fill
+                sizes="(min-width: 1024px) 36rem, 100vw"
+                className="object-contain object-left"
+              />
+            </figure>
+            <div className="order-1 lg:order-2">
+              <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">What we do</h2>
+              <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
+                <p>
+                  CrawlGuard treats crawl space moisture in Florence as a building problem. We seal
+                  the space with a continuous liner and best-in-class vapor barrier materials, then
+                  hold humidity down with an AprilAire crawl space dehumidifier sized to the house.
+                  Where storm water is the issue, a Zoeller sump pump and a discharged basin move
+                  that water out before anything is sealed. Encapsulation, repair, monitoring, and
+                  mold and moisture evaluation follow what the inspection finds.
+                </p>
+                <p>
+                  The failure pattern changes across Florence. Older and historic homes near
+                  downtown Florence and Timrod Park often have open soil, aging brick piers, and
+                  decades of humid air that soften sills and joists. Newer homes near Irby Street
+                  and Third Loop Road more often show a thin or poorly sealed liner, wet
+                  insulation, and condensation on ducts after a Pee Dee summer. Drainage and
+                  foundation repair stay on their own pages when water is standing or the
+                  structure has already moved.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {featured && (
+        <>
+        <div className="section-fade-band section-fade-white-mist" aria-hidden />
+        <section aria-labelledby="featured-heading" className="relative z-10 bg-mist">
+          <div className="container-x grid items-center gap-10 pt-8 pb-10 lg:grid-cols-5">
+            <Photo
+              aspect="aspect-[4/3] lg:aspect-[5/4]"
+              className="lg:col-span-3"
+              src={featured.photos[0]?.src}
+              label={featured.photos[0]?.label}
+              shot={featured.photos[0]?.shot}
+              alt={featured.photos[0]?.alt}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <div className="lg:col-span-2">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">
+                Featured project
+              </p>
+              <h2 id="featured-heading" className="mt-3 text-3xl font-bold text-brand-900 md:text-4xl">
+                {featured.town}
+              </h2>
+              <div className="mt-5 space-y-4 text-base leading-relaxed text-brand-800/95 md:text-lg">
+                <p>
+                  Under this Florence house, storm water sat in the crawl space, the first floor
+                  smelled musty, and a hallway had gone soft over damp joists. An interior drain and
+                  sump pump went in first, so the water had a way out.
+                </p>
+                <p>
+                  The crawl space was then encapsulated, and a dehumidifier was set to hold the
+                  humidity down. Softened joists were sistered with new lumber, and the floor was
+                  brought back onto sound supports.
+                </p>
+              </div>
+              <Link
+                href={`/projects/${featured.slug}`}
+                className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 hover:text-signal-dark"
+              >
+                See the Florence project
+                <span aria-hidden>→</span>
+              </Link>
+            </div>
+          </div>
+          {stills.length > 0 && (
+            <div className="container-x grid gap-4 pb-8 sm:grid-cols-3">
+              {stills.map((photo) => (
+                <div key={photo.caption} className="overflow-hidden rounded-2xl border border-black/15 bg-white shadow-lg">
+                  <Photo
+                    aspect="aspect-[4/3]"
+                    className="rounded-none"
+                    src={photo.src}
+                    label={photo.label}
+                    shot={photo.shot}
+                    alt={photo.alt}
+                  />
+                  <p className="px-4 py-3 text-sm font-semibold text-brand-900">{photo.caption}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+        <div className="section-fade-band section-fade-mist-white" aria-hidden />
+        </>
+      )}
+
+      <GetInspired />
+      <div className="section-fade-band section-fade-white-mist" aria-hidden />
+      <div className="relative z-10">
+        <GoogleReviews />
+      </div>
+
+      <div className="section-fade-band section-fade-mist-white" aria-hidden />
+      <div className="section-gap-white" aria-hidden />
+
+      <ServiceAreaMap />
+
+      <div className="relative z-10 bg-white">
+        <div className="container-x">
+          <Cta revealBackground />
         </div>
-      </main>
-    </div>
+      </div>
+    </>
   );
 }

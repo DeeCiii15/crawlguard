@@ -22,7 +22,30 @@
 
 # misc
 .DS_Store
+
+# keys, certificates, and credential files
 *.pem
+*.key
+*.p12
+*.pfx
+*.p8
+*.keystore
+*.jks
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+credentials.json
+*-credentials.json
+service-account*.json
+serviceAccount*.json
+google-services.json
+GoogleService-Info.plist
+secrets/
+*.secret
+.netrc
+.npmrc
+.sentryclirc
 
 # debug
 npm-debug.log*
@@ -30,8 +53,11 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files and local config (can opt-in for committing if needed)
 .env*
+!.env.example
+.envrc
+.direnv/
 
 # vercel
 .vercel

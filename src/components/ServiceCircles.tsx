@@ -1,0 +1,141 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import type { Hub } from "@/content/categories";
+import type { Service } from "@/content/services";
+
+const PHOTOS: Record<string, string> = {
+  "crawl-space-encapsulation": "/circles/crawl-space-encapsulation.jpg",
+  "crawl-space-repair": "/circles/crawl-space-repair.jpg",
+  "crawl-space-moisture-control": "/circles/crawl-space-moisture-control.jpg",
+  "crawl-space-vapor-barrier": "/circles/crawl-space-vapor-barrier.jpg",
+  "crawl-space-dehumidifier-installation": "/circles/crawl-space-dehumidifier-installation.jpg",
+  "crawl-space-moisture-monitoring": "/circles/crawl-space-moisture-monitoring.jpg",
+  "crawl-space-mold-and-moisture-evaluation": "/circles/crawl-space-mold-and-moisture-evaluation.jpg",
+  drainage: "/circles/drainage.jpg",
+  foundation: "/circles/foundation.jpg",
+};
+
+function PhotoButton({ src, size }: { src: string; size: string }) {
+  return (
+    <span className={`relative block overflow-hidden rounded-full border-2 border-white bg-brand-900 shadow-[0_14px_28px_rgba(16,16,16,0.28)] ring-4 ring-white ${size}`}>
+      <Image
+        src={src}
+        alt=""
+        fill
+        sizes="(min-width: 1024px) 144px, (min-width: 640px) 128px, 112px"
+        className="object-cover transition duration-300 group-hover:scale-110"
+      />
+    </span>
+  );
+}
+
+export function WaterproofingCircles({ services }: { services: readonly Service[] }) {
+  return (
+    <ul className="relative z-10 grid grid-cols-2 justify-items-center gap-x-3 gap-y-8 sm:grid-cols-4 lg:-mt-[5.5rem] lg:grid-cols-7">
+      {services.map((service) => (
+        <li key={service.slug} className="w-full max-w-40">
+          <Link
+            href={`/services/${service.slug}`}
+            className="group flex flex-col items-center text-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-signal"
+          >
+            <PhotoButton
+              src={PHOTOS[service.slug]}
+              size="mx-auto h-28 w-28 sm:h-32 sm:w-32 lg:h-36 lg:w-36"
+            />
+            <span className="mt-3 text-sm font-semibold leading-snug text-brand-900 group-hover:text-brand-700">
+              {service.name}
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+const CATEGORY_LINE: Record<Hub["id"], string> = {
+  waterproofing: "",
+  drainage: "Drains, sump pumps, and a way out for the water.",
+  foundation: "Joists, piers, sills, and floors that have moved.",
+};
+
+const CATEGORY_FOCUS: Record<Hub["id"], string> = {
+  waterproofing: "object-center",
+  drainage: "object-[center_58%]",
+  foundation: "object-[28%_center]",
+};
+
+export function CategoryBand({ hubs }: { hubs: readonly Hub[] }) {
+  const band = useRef<HTMLUListElement>(null);
+  const [phase, setPhase] = useState<"idle" | "ready" | "in">("idle");
+
+  useEffect(() => {
+    const node = band.current;
+    if (!node) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reduce.matches) {
+      setPhase("in");
+      return;
+    }
+
+    setPhase("ready");
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting && entry.intersectionRatio >= 0.55) {
+          setPhase("in");
+          observer.disconnect();
+        }
+      },
+      { threshold: [0.55, 0.75] },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div className="container-x py-10">
+      <ul ref={band} className="grid gap-4 md:grid-cols-2 md:gap-6">
+        {hubs.map((hub, index) => (
+          <li
+            key={hub.id}
+            className={`transition-transform duration-1000 ease-out ${
+              phase === "ready"
+                ? hub.id === "foundation"
+                  ? "translate-x-[110%]"
+                  : "-translate-x-[110%]"
+                : "translate-x-0"
+            }`}
+            style={{ transitionDelay: phase === "in" ? `${index * 140}ms` : "0ms" }}
+          >
+            <Link
+              href={hub.href}
+              className="group block cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-signal"
+            >
+              <span className="relative block aspect-[16/9] overflow-hidden bg-brand-900">
+                <Image
+                  src={PHOTOS[hub.id]}
+                  alt=""
+                  fill
+                  sizes="(min-width: 768px) 36rem, 100vw"
+                  className={`object-cover transition duration-300 group-hover:scale-105 ${CATEGORY_FOCUS[hub.id]}`}
+                />
+                <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent" aria-hidden />
+                <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-5 py-4 text-white">
+                  <span className="min-w-0">
+                    <span className="block text-xl font-bold underline-offset-4 group-hover:underline md:text-2xl">{hub.label}</span>
+                    <span className="mt-1 block text-sm leading-snug text-white/90">{CATEGORY_LINE[hub.id]}</span>
+                  </span>
+                  <span className="shrink-0 whitespace-nowrap text-sm font-semibold text-white/90 underline-offset-4 group-hover:text-white group-hover:underline">
+                    View →
+                  </span>
+                </span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}

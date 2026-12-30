@@ -1,0 +1,53 @@
+{
+  "order": 1,
+  "slug": "sample-full-scope-florence",
+  "title": "Full-Scope Crawl Space in Florence",
+  "town": "Florence",
+  "market": "florence-sc",
+  "services": [
+    "crawl-space-encapsulation",
+    "crawl-space-dehumidifier-installation",
+    "french-drain-installation",
+    "sump-pump-installation",
+    "structural-floor-joist-repair"
+  ],
+  "summary": "A Florence crawl space that needed the full scope: an interior drain and sump to move storm water out, encapsulation with a dehumidifier, and joists sistered where the wood had softened.",
+  "problem": "The first floor smelled musty, the crawl space held water after storms, and a hallway had gone soft over joists that stayed damp.",
+  "work": [
+    "An interior drain and sump pump were installed first, so storm water had a way out before the space was sealed.",
+    "The crawl space was encapsulated, the vents were closed, and a dehumidifier was set to hold the humidity down.",
+    "Softened joists were sistered with new lumber, and the floor was brought back onto sound supports."
+  ],
+  "result": "A dry, sealed crawl space on repaired structure, with the drainage, the waterproofing, and the joist repair each doing a different part of the job.",
+  "placeholder": true,
+  "photos": [
+    {
+      "file": "after.jpg",
+      "label": "After",
+      "alt": "Sample stand-in: finished crawl space encapsulation",
+      "caption": "After: sealed crawl space",
+      "shot": "AFTER: the finished crawl space, liner sealed, dehumidifier in place, structure repaired. Same angle as the before photo."
+    },
+    {
+      "file": "before.jpg",
+      "label": "Before",
+      "alt": "Sample stand-in: wet crawl space before work",
+      "caption": "Before: what we found",
+      "shot": "BEFORE: standing water, open vents, and softened joists under the same Florence house."
+    },
+    {
+      "file": "during.jpg",
+      "label": "During",
+      "alt": "Sample stand-in: interior drain and sump during installation",
+      "caption": "During: drainage",
+      "shot": "DURING: interior drain and sump basin before the liner goes down."
+    },
+    {
+      "file": "detail.jpg",
+      "label": "After",
+      "alt": "Sample stand-in: repaired joists in an encapsulated crawl space",
+      "caption": "Detail: joist repair",
+      "shot": "DETAIL: sistered joists inside the finished encapsulation."
+    }
+  ]
+}

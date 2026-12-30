@@ -1,0 +1,33 @@
+{
+  "order": 1,
+  "slug": "example-florence-crawl-space",
+  "title": "Crawl Space Encapsulation in Florence",
+  "town": "Florence",
+  "market": "florence-sc",
+  "services": [
+    "crawl-space-encapsulation"
+  ],
+  "summary": "Short summary shown on project cards and the project page.",
+  "problem": "What the homeowner noticed and what the inspection found.",
+  "work": [
+    "What was installed or repaired, in plain language."
+  ],
+  "result": "Conditions after the work.",
+  "placeholder": false,
+  "photos": [
+    {
+      "file": "before.jpg",
+      "label": "Before",
+      "alt": "Crawl space before encapsulation",
+      "caption": "Before: what we found",
+      "shot": "BEFORE: the problem area before any work began."
+    },
+    {
+      "file": "after.jpg",
+      "label": "After",
+      "alt": "Crawl space after encapsulation",
+      "caption": "After: finished system",
+      "shot": "AFTER: the same view as the before photo, completed."
+    }
+  ]
+}
