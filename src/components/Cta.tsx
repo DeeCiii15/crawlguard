@@ -7,8 +7,8 @@ import { SITE } from "@/lib/site";
 import { CTA_IMAGE } from "@/lib/heroes";
 
 export function Cta({
-  title = "Find out what's happening under your home",
-  body = "Tell us what you're seeing. We'll inspect the space, explain what we find, and recommend only what it needs.",
+  title = "Want to find out what's happening under your home?",
+  body = "We'll inspect the space, explain what we find, and recommend only what it needs.",
   backgroundImage,
   revealBackground = false,
 }: {
@@ -55,7 +55,7 @@ export function Cta({
   return (
     <section
       ref={card}
-      className={`relative isolate my-14 overflow-hidden rounded-3xl border border-black/10 p-8 text-white shadow-[0_22px_50px_rgba(16,16,16,0.28)] md:p-12 ${
+      className={`relative isolate my-14 overflow-hidden rounded-3xl border border-black/10 p-8 text-white shadow-[0_22px_50px_rgba(16,16,16,0.28)] max-md:my-10 max-md:px-5 max-md:py-5 md:p-12 ${
         photo ? "" : "bg-gradient-to-br from-brand-900 to-brand-700"
       }`}
     >
@@ -78,17 +78,17 @@ export function Cta({
       )}
       <div className="relative">
         <h2 className="max-w-2xl text-2xl font-bold md:text-3xl">{title}</h2>
-        <p className={`mt-3 max-w-2xl ${photo ? "text-white/90" : "text-brand-100"}`}>{body}</p>
-        <div className="mt-6 flex flex-wrap gap-3 max-md:justify-center">
+        <p className={`mt-3 max-w-2xl max-md:mt-2 ${photo ? "text-white/90" : "text-brand-100"}`}>{body}</p>
+        <div className="mt-6 flex flex-wrap gap-3 max-md:mt-4 max-md:flex-col max-md:items-stretch">
           <Link
             href="/schedule-inspection"
-            className="rounded-lg bg-signal px-6 py-3 font-semibold text-white transition hover:bg-signal-dark"
+            className="rounded-lg bg-signal px-6 py-3 font-semibold text-white transition hover:bg-signal-dark max-md:inline-flex max-md:h-12 max-md:w-full max-md:items-center max-md:justify-center max-md:py-0"
           >
             Schedule an Inspection
           </Link>
           <a
             href={`tel:${SITE.phone.tel}`}
-            className="rounded-lg border border-white/30 px-6 py-3 font-semibold text-white transition hover:bg-white/10"
+            className="rounded-lg border border-white/30 px-6 py-3 font-semibold text-white transition hover:bg-white/10 max-md:inline-flex max-md:h-12 max-md:w-full max-md:items-center max-md:justify-center max-md:py-0"
           >
             Call {SITE.phone.display}
           </a>

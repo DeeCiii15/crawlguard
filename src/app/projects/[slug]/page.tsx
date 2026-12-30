@@ -140,10 +140,7 @@ async function ProjectContent({
           </div>
         </section>
 
-        <Cta
-          title="Have a similar problem?"
-          body="Tell us what you're seeing. We'll inspect, explain what we find, and recommend only what your home needs."
-        />
+        <Cta />
       </div>
     </>
   );

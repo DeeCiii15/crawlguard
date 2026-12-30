@@ -47,7 +47,7 @@ export function GoogleReviews() {
               Google reviews
             </p>
             <h2 id="reviews-heading" className="mt-2 text-2xl font-bold text-brand-900 md:text-3xl">
-              What homeowners say about CrawlGuard
+              What homeowners say about us
             </h2>
           </div>
           <div className="hidden flex-wrap gap-3 md:flex">{reviewButtons}</div>

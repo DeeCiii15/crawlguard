@@ -79,7 +79,7 @@ export default function HomePage() {
 
       <section id="categories" className="relative z-10 scroll-mt-28 overflow-x-hidden border-b border-brand-100 bg-white">
         <div className="container-x pt-12 text-center">
-          <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">Other services</h2>
+          <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-signal max-md:text-center">Other services</h2>
         </div>
         <CategoryBand hubs={SECONDARY_HUBS} />
       </section>
@@ -88,8 +88,10 @@ export default function HomePage() {
         <div className="container-x space-y-16 pt-16 pb-8">
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <div className="max-md:text-center">
-              <SectionLabel>About us</SectionLabel>
-              <h2 id="about-heading" className="mt-2 text-2xl font-bold text-brand-900 md:text-3xl">
+              <SectionLabel as="h1" id="about-heading" className="max-md:text-center">
+                About us
+              </SectionLabel>
+              <h2 className="mt-2 text-2xl font-bold text-brand-900 max-md:text-left md:text-3xl">
                 Who we are
               </h2>
               <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
@@ -134,7 +136,7 @@ export default function HomePage() {
               <ImageViewer src="/about/van.png" alt="CrawlGuard service van" />
             </figure>
             <div className="order-1 max-md:text-center lg:order-2">
-              <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">What we do</h2>
+              <h2 className="text-2xl font-bold text-brand-900 max-md:text-left md:text-3xl">What we do</h2>
               <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
                 <p>
                   CrawlGuard treats crawl space moisture in Florence as a building problem. We seal
@@ -165,7 +167,7 @@ export default function HomePage() {
         <section aria-labelledby="featured-heading" className="relative z-10 bg-mist">
           <div className="container-x pt-8 md:hidden">
             <p className="mb-4 text-center text-sm font-semibold uppercase tracking-[0.18em] text-signal">
-              Featured project in {featured.town}
+              Featured project
             </p>
           </div>
           <div className="container-x grid items-center gap-10 pb-10 md:pt-8 lg:grid-cols-5">

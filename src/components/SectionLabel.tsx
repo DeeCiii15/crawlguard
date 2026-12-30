@@ -4,13 +4,17 @@ import type { ReactNode } from "react";
 export function SectionLabel({
   children,
   className = "",
+  as: Tag = "p",
+  id,
 }: {
   children: ReactNode;
   className?: string;
+  as?: "p" | "h1" | "h2";
+  id?: string;
 }) {
   return (
-    <p className={`text-sm font-semibold uppercase tracking-[0.18em] text-signal ${className}`}>
+    <Tag id={id} className={`text-sm font-semibold uppercase tracking-[0.18em] text-signal ${className}`}>
       {children}
-    </p>
+    </Tag>
   );
 }

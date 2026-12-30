@@ -117,14 +117,14 @@ export function GetInspired() {
       {/* Legacy anchors from the previous "Get inspired" name. */}
       <span id="inspired" className="sr-only scroll-mt-28" />
       <span id="get-inspired" className="sr-only scroll-mt-28" />
-      <div className="container-x flex flex-wrap items-end justify-between gap-4 max-md:items-baseline max-md:gap-x-3 max-md:text-left">
-        <div>
-          <SectionLabel>Projects</SectionLabel>
-          <h2 id="inspired-heading" className="mt-2 scroll-mt-28 text-2xl font-bold text-brand-900 md:text-3xl">
-            Jobs we&apos;ve done
+      <div className="container-x flex flex-wrap items-end justify-between gap-4">
+        <div className="max-md:w-full">
+          <SectionLabel className="max-md:text-center">Projects</SectionLabel>
+          <h2 id="inspired-heading" className="mt-2 scroll-mt-28 text-2xl font-bold text-brand-900 max-md:text-left md:text-3xl">
+            Work we are proud of
           </h2>
         </div>
-        <Link href="/projects" className="text-sm font-semibold text-brand-900 hover:text-brand-700">
+        <Link href="/projects" className="hidden text-sm font-semibold text-brand-600 hover:text-signal-dark md:inline">
           View projects
         </Link>
       </div>
@@ -163,6 +163,11 @@ export function GetInspired() {
             </Link>
           ))}
         </div>
+      </div>
+      <div className="container-x mt-2 flex justify-end md:hidden">
+        <Link href="/projects" className="text-sm font-semibold text-brand-600 hover:text-signal-dark">
+          View projects
+        </Link>
       </div>
     </section>
   );

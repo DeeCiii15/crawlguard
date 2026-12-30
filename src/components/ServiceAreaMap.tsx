@@ -174,7 +174,7 @@ export function ServiceAreaMap({
 
       <div className="md:hidden">
         {sectionLabel ? (
-          <h2 className="container-x pb-3 pt-6 text-sm font-semibold uppercase tracking-[0.18em] text-signal">
+          <h2 className="container-x pb-3 pt-6 text-center text-sm font-semibold uppercase tracking-[0.18em] text-signal">
             Areas we serve
           </h2>
         ) : (
