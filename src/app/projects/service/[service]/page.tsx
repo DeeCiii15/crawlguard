@@ -3,7 +3,6 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SERVICES, getService } from "@/content/services";
-import { parentHub } from "@/content/categories";
 import { projectsForService, hasRealProjects } from "@/content/projects";
 import { ProjectCard } from "@/components/ProjectCard";
 import { Cta } from "@/components/Cta";
@@ -54,7 +53,6 @@ async function ProjectsByServiceContent({
   const service = getService(slug);
   if (!service) notFound();
   const list = projectsForService(slug);
-  const parent = parentHub(slug);
 
   return (
     <>
@@ -65,23 +63,6 @@ async function ProjectsByServiceContent({
       <h1 className="text-3xl font-extrabold text-white md:mt-3 md:text-4xl">
         {service.name} Projects
       </h1>
-      <p className="mt-3 max-w-2xl text-lg text-white/90">
-        Recent {service.name.toLowerCase()} work, with photos and a look at what the job involved.{" "}
-        <Link
-          href={`/services/${service.slug}`}
-          className="font-semibold text-white underline underline-offset-2"
-        >
-          Learn more about {service.name.toLowerCase()}
-        </Link>
-        . This service sits under{" "}
-        <Link
-          href={parent.href}
-          className="font-semibold text-white underline underline-offset-2"
-        >
-          {parent.label}
-        </Link>
-        .
-      </p>
     </PageHero>
 
     <div className="container-x py-14">

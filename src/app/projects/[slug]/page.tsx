@@ -82,7 +82,6 @@ async function ProjectContent({
           <header className="grid gap-6 md:mt-6 md:grid-cols-3 md:items-end">
             <div className="md:col-span-2">
               <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">{project.title}</h1>
-              <p className="mt-4 max-w-2xl text-lg leading-relaxed text-brand-100">{project.summary}</p>
             </div>
             <dl className="space-y-4 text-sm">
               <div>

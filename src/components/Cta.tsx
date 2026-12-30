@@ -8,12 +8,10 @@ import { CTA_IMAGE } from "@/lib/heroes";
 
 export function Cta({
   title = "Want to find out what's happening under your home?",
-  body = "We'll inspect the space, explain what we find, and recommend only what it needs.",
   backgroundImage,
   revealBackground = false,
 }: {
   title?: string;
-  body?: string;
   backgroundImage?: string;
   revealBackground?: boolean;
 }) {
@@ -55,7 +53,7 @@ export function Cta({
   return (
     <section
       ref={card}
-      className={`relative isolate my-14 overflow-hidden rounded-3xl border border-black/10 p-8 text-white shadow-[0_22px_50px_rgba(16,16,16,0.28)] max-md:my-10 max-md:px-5 max-md:py-5 md:p-12 ${
+      className={`relative isolate my-14 overflow-hidden rounded-3xl border border-black/10 p-8 text-white shadow-[0_22px_50px_rgba(16,16,16,0.28)] max-md:my-10 max-md:min-h-[318px] max-md:px-5 max-md:py-5 md:p-12 ${
         photo ? "" : "bg-gradient-to-br from-brand-900 to-brand-700"
       }`}
     >
@@ -78,7 +76,6 @@ export function Cta({
       )}
       <div className="relative">
         <h2 className="max-w-2xl text-2xl font-bold md:text-3xl">{title}</h2>
-        <p className={`mt-3 max-w-2xl max-md:mt-2 ${photo ? "text-white/90" : "text-brand-100"}`}>{body}</p>
         <div className="mt-6 flex flex-wrap gap-3 max-md:mt-4 max-md:flex-col max-md:items-stretch">
           <Link
             href="/schedule-inspection"

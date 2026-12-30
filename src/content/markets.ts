@@ -1,7 +1,7 @@
 /**
  * Market hubs. Florence is the core market (where the Google profile can realistically
- * rank in the map pack). Columbia and Myrtle Beach are extended markets that rely on
- * organic pages, reviews, and paid; their copy must stay honest that service is travelled to.
+ * rank in the map pack). Columbia and Myrtle Beach are part of the regular service area.
+ * Keep Florence as the focus, and write Columbia and Myrtle Beach as places we serve.
  *
  * Copy here is a FIRST DRAFT. Local specifics (housing stock, drainage, projects, reviews)
  * must be replaced with verified facts and real projects as they come in. Do not clone these
@@ -81,11 +81,11 @@ export const MARKETS: Market[] = [
     slug: "columbia-sc",
     name: "Columbia & the Midlands",
     tier: "extended",
-    metaTitle: "Crawl Space Encapsulation & Foundation Repair near Columbia, SC",
+    metaTitle: "Crawl Space Encapsulation & Foundation Repair in Columbia, SC",
     metaDescription:
       "CrawlGuard serves the Columbia, SC area with crawl space encapsulation, dehumidifiers, drainage, moisture monitoring, and foundation repair. Schedule an inspection.",
     h1: "Crawl Space & Foundation Moisture Defense in Columbia, SC",
-    lede: "We travel from Florence to protect Columbia-area homes from crawl space moisture and the foundation problems it causes.",
+    lede: "We protect Columbia-area homes from crawl space moisture and the foundation problems it causes.",
     towns: [
       "Columbia",
       "West Columbia",
@@ -98,7 +98,7 @@ export const MARKETS: Market[] = [
     ],
     counties: ["Richland County", "Lexington County", "Kershaw County", "Sumter County"],
     paragraphs: [
-      "CrawlGuard is based in Florence and schedules projects across the Columbia area. When you reach out, we'll be upfront about timing and what's involved in getting to your home.",
+      "CrawlGuard is based in Florence and serves homes across the Columbia area.",
       "Midlands homes face the same moisture issues as the rest of South Carolina: humidity, seasonal rain, and crawl spaces that were built to be vented. We start with an inspection and recommend only what your crawl space needs.",
     ],
     featured: [
@@ -113,8 +113,8 @@ export const MARKETS: Market[] = [
         body: "Many established Columbia-area neighborhoods have older homes where crawl space moisture and aging supports are common. (Draft: replace with verified local specifics.)",
       },
       {
-        title: "Clear about distance",
-        body: "We're based in Florence. We'll tell you up front how scheduling works for your area.",
+        title: "Based in Florence",
+        body: "We're based in Florence and serve homes across the Columbia area.",
       },
     ],
   },
@@ -122,11 +122,11 @@ export const MARKETS: Market[] = [
     slug: "myrtle-beach-sc",
     name: "Myrtle Beach & the Grand Strand",
     tier: "extended",
-    metaTitle: "Crawl Space & Foundation Moisture Control near Myrtle Beach, SC",
+    metaTitle: "Crawl Space & Foundation Moisture Control in Myrtle Beach, SC",
     metaDescription:
       "CrawlGuard serves the Myrtle Beach and Grand Strand area with moisture control, drainage, sump pumps, and foundation repair. Schedule an inspection.",
     h1: "Crawl Space & Foundation Moisture Defense in Myrtle Beach, SC",
-    lede: "Coastal humidity and high groundwater are tough on homes. We travel from Florence to help Grand Strand homeowners control moisture under their homes.",
+    lede: "Coastal humidity and high groundwater are tough on homes. We help Grand Strand homeowners control moisture under their homes.",
     towns: [
       "Myrtle Beach",
       "Conway",
@@ -140,7 +140,7 @@ export const MARKETS: Market[] = [
     ],
     counties: ["Horry County", "Georgetown County"],
     paragraphs: [
-      "CrawlGuard is based in Florence and takes on projects across the Grand Strand. When you contact us, we'll talk through timing and logistics up front.",
+      "CrawlGuard is based in Florence and serves homes across the Grand Strand.",
       "Near the coast, humidity is high and groundwater is closer to the surface, so drainage, sump pumps, and humidity control matter a lot. We'll look at what's under your home and what it needs.",
     ],
     featured: [
@@ -155,8 +155,8 @@ export const MARKETS: Market[] = [
         body: "Salt-air humidity and shallow groundwater make drainage and humidity control especially important. (Draft: verify what housing types dominate here before expanding.)",
       },
       {
-        title: "Clear about distance",
-        body: "We're based in Florence. We'll tell you up front how scheduling works for your area.",
+        title: "Based in Florence",
+        body: "We're based in Florence and serve homes across the Grand Strand.",
       },
     ],
   },

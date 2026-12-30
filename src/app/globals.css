@@ -105,3 +105,23 @@ details > summary::-webkit-details-marker {
     animation: none;
   }
 }
+
+/* About columns slide in from the side of the screen. */
+.about-row > * {
+  transition: transform 1000ms ease-out;
+}
+
+.about-row-ready[data-from="right"] > * {
+  transform: translateX(100vw);
+}
+
+.about-row-ready[data-from="left"] > * {
+  transform: translateX(-100vw);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-row > * {
+    transition: none;
+    transform: none;
+  }
+}

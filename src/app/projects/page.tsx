@@ -27,9 +27,6 @@ export default function ProjectsHubPage() {
     <>
       <PageHero image={PROJECTS_HERO}>
         <h1 className="max-w-3xl text-3xl font-extrabold leading-tight md:text-5xl">Our projects</h1>
-        <p className="mt-5 max-w-2xl text-lg text-white/90">
-          A look at work we&apos;re proud of around Florence and the towns we travel to.
-        </p>
       </PageHero>
 
       <div className="container-x py-14">

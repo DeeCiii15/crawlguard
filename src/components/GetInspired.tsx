@@ -120,7 +120,7 @@ export function GetInspired() {
       <div className="container-x flex flex-wrap items-end justify-between gap-4">
         <div className="max-md:w-full">
           <SectionLabel className="max-md:text-center">Projects</SectionLabel>
-          <h2 id="inspired-heading" className="mt-2 scroll-mt-28 text-2xl font-bold text-brand-900 max-md:text-left md:text-3xl">
+          <h2 id="inspired-heading" className="mt-2 scroll-mt-28 text-2xl font-bold text-brand-900 max-md:text-center md:text-3xl">
             Work we are proud of
           </h2>
         </div>

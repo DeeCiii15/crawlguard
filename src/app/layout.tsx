@@ -10,6 +10,7 @@ import { MARKETS } from "@/content/markets";
 import { HUBS } from "@/content/categories";
 import { SERVICES } from "@/content/services";
 import { socialTags } from "@/lib/seo";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -118,6 +119,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <StickyCallBar />
+        <Analytics />
       </body>
     </html>
   );

@@ -13,6 +13,7 @@ import { ServiceAreaMap } from "@/components/ServiceAreaMap";
 import Image from "next/image";
 import { ImageViewer } from "@/components/ImageViewer";
 import { SectionLabel } from "@/components/SectionLabel";
+import { AboutRow } from "@/components/AboutRow";
 import { socialTags } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -84,14 +85,14 @@ export default function HomePage() {
         <CategoryBand hubs={SECONDARY_HUBS} />
       </section>
 
-      <section id="about" aria-labelledby="about-heading" className="relative z-10 scroll-mt-28 bg-white">
+      <section id="about" aria-labelledby="about-heading" className="relative z-10 scroll-mt-28 overflow-x-hidden bg-white">
         <div className="container-x space-y-16 pt-16 pb-8">
-          <div className="grid items-center gap-10 lg:grid-cols-2">
+          <AboutRow from="right" className="grid items-center gap-10 lg:grid-cols-2">
             <div className="max-md:text-center">
               <SectionLabel as="h1" id="about-heading" className="max-md:text-center">
                 About us
               </SectionLabel>
-              <h2 className="mt-2 text-2xl font-bold text-brand-900 max-md:text-left md:text-3xl">
+              <h2 className="mt-2 text-2xl font-bold text-brand-900 max-md:text-center md:text-3xl">
                 Who we are
               </h2>
               <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
@@ -122,9 +123,9 @@ export default function HomePage() {
                 Owner photo to be added
               </figcaption>
             </figure>
-          </div>
+          </AboutRow>
 
-          <div className="grid items-center gap-10 lg:grid-cols-2">
+          <AboutRow from="left" className="grid items-center gap-10 lg:grid-cols-2">
             <figure className="relative order-2 aspect-[16/10] lg:order-1">
               <Image
                 src="/about/van.png"
@@ -136,7 +137,7 @@ export default function HomePage() {
               <ImageViewer src="/about/van.png" alt="CrawlGuard service van" />
             </figure>
             <div className="order-1 max-md:text-center lg:order-2">
-              <h2 className="text-2xl font-bold text-brand-900 max-md:text-left md:text-3xl">What we do</h2>
+              <h2 className="text-2xl font-bold text-brand-900 max-md:text-center md:text-3xl">What we do</h2>
               <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
                 <p>
                   CrawlGuard treats crawl space moisture in Florence as a building problem. We seal
@@ -157,7 +158,7 @@ export default function HomePage() {
                 </p>
               </div>
             </div>
-          </div>
+          </AboutRow>
         </div>
       </section>
 

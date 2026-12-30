@@ -21,12 +21,12 @@ export const SITE = {
   },
   // Change hours here. display is what visitors see; schema feeds structured data.
   hours: {
-    display: "Monday–Friday, 8 AM–5 PM",
+    display: "Monday–Friday, 8 a.m.–6 p.m.",
     schema: [
       {
         dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
         opens: "08:00",
-        closes: "17:00",
+        closes: "18:00",
       },
     ],
   },

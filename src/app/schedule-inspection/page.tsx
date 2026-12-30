@@ -24,10 +24,6 @@ export default function ScheduleInspectionPage() {
         <h1 className="text-3xl font-extrabold text-white md:text-4xl">
           Schedule an Inspection
         </h1>
-        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/90">
-          Tell us what you&apos;re noticing under or inside your home. We&apos;ll follow up to
-          set up an inspection, look at the cause, and explain your options.
-        </p>
       </PageHero>
       <div className="container-x grid gap-12 py-14 md:grid-cols-5">
         <div className="order-2 max-md:text-center md:order-1 md:col-span-2">

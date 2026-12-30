@@ -32,6 +32,29 @@ export const SERVICE_AREA_HERO = "/heroes/service-areas.jpg";
 export const PROJECTS_HERO = "/hero-encapsulation.jpg";
 export const CTA_IMAGE = "/hero-encapsulation.jpg";
 
+/** Body photos for service pages. Separate from the hero images. */
+export const SERVICE_PHOTOS: Record<string, string> = {
+  "crawl-space-encapsulation": "/services/crawl-space-encapsulation.jpg",
+  "crawl-space-repair": "/services/crawl-space-repair.jpg",
+  "crawl-space-moisture-control": "/services/crawl-space-moisture-control.jpg",
+  "crawl-space-vapor-barrier": "/services/crawl-space-vapor-barrier.jpg",
+  "crawl-space-dehumidifier-installation": "/services/crawl-space-dehumidifier-installation.jpg",
+  "crawl-space-moisture-monitoring": "/services/crawl-space-moisture-monitoring.jpg",
+  "crawl-space-mold-and-moisture-evaluation": "/services/crawl-space-mold-and-moisture-evaluation.jpg",
+  "french-drain-installation": "/services/french-drain-installation.jpg",
+  "sump-pump-installation": "/services/sump-pump-installation.jpg",
+  "sump-basin-and-discharge": "/services/sump-basin-and-discharge.jpg",
+  "foundation-repair": "/services/foundation-repair.jpg",
+  "sagging-floor-repair": "/services/sagging-floor-repair.jpg",
+  "structural-floor-joist-repair": "/services/structural-floor-joist-repair.jpg",
+  "pier-and-post-repair": "/services/pier-and-post-repair.jpg",
+  "sill-and-framing-repair": "/services/sill-and-framing-repair.jpg",
+};
+
 export function serviceHero(slug: string) {
   return SERVICE_HEROES[slug] ?? "/hero-encapsulation.jpg";
+}
+
+export function servicePhoto(slug: string) {
+  return SERVICE_PHOTOS[slug];
 }

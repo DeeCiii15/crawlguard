@@ -12,12 +12,12 @@ import { pageTitle, socialTags } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Service Areas around Florence, SC",
   description:
-    "CrawlGuard is based in Florence, SC and serves Florence County and the surrounding Pee Dee. Projects also reach the Columbia and Myrtle Beach areas.",
+    "CrawlGuard is based in Florence, SC and serves Florence County, the surrounding Pee Dee, Columbia, and Myrtle Beach.",
   alternates: { canonical: "/service-areas" },
   ...socialTags({
     title: pageTitle("Service Areas around Florence, SC"),
     description:
-      "CrawlGuard is based in Florence, SC and serves Florence County and the surrounding Pee Dee. Projects also reach the Columbia and Myrtle Beach areas.",
+      "CrawlGuard is based in Florence, SC and serves Florence County, the surrounding Pee Dee, Columbia, and Myrtle Beach.",
     path: "/service-areas",
     image: { url: SERVICE_AREA_HERO, alt: "Florence neighborhood street" },
   }),
@@ -30,10 +30,6 @@ export default function ServiceAreasPage() {
         <h1 className="max-w-3xl text-3xl font-extrabold text-white md:text-5xl">
           Areas we serve
         </h1>
-        <p className="mt-4 max-w-2xl text-lg text-white/90">
-          Florence is home base. We work across Florence County and the nearby Pee Dee, and we
-          also take projects farther out when the schedule allows.
-        </p>
       </PageHero>
 
       <div className="container-x py-14">

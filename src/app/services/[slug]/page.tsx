@@ -13,7 +13,7 @@ import { Faq } from "@/components/Faq";
 import { Cta } from "@/components/Cta";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHero, RouteFallback } from "@/components/PageHero";
-import { serviceHero } from "@/lib/heroes";
+import { serviceHero, servicePhoto } from "@/lib/heroes";
 import { pageTitle, socialTags } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -160,7 +160,11 @@ async function ServiceContent({
             </p>
           </div>
           <div className="lg:sticky lg:top-24">
-            <Photo shot={service.photoShot} />
+            <Photo
+              src={servicePhoto(service.slug)}
+              alt={service.photoShot}
+              shot={service.photoShot}
+            />
           </div>
         </section>
 
