@@ -80,7 +80,7 @@ export default function ServiceAreasPage() {
                   className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/25"
                   aria-hidden
                 />
-                <span className="relative">
+                <span className="relative max-md:text-center">
                   <span className="block text-lg font-bold leading-snug">{hub.label}</span>
                   <span className="mt-2 block text-sm leading-relaxed text-white/90">
                     {hub.description}

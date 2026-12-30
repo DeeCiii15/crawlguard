@@ -76,19 +76,19 @@ export function Cta({
           <div className="absolute inset-0 bg-black/60" aria-hidden />
         </>
       )}
-      <div className="relative">
+      <div className="relative max-md:text-center">
         <h2 className="max-w-2xl text-2xl font-bold md:text-3xl">{title}</h2>
         <p className={`mt-3 max-w-2xl ${photo ? "text-white/90" : "text-brand-100"}`}>{body}</p>
-        <div className="mt-6 flex flex-wrap gap-3 max-md:justify-center">
+        <div className="mt-6 flex flex-wrap gap-3 max-md:flex-col max-md:items-stretch">
           <Link
             href="/schedule-inspection"
-            className="rounded-lg bg-signal px-6 py-3 font-semibold text-white transition hover:bg-signal-dark"
+            className="inline-flex items-center justify-center rounded-lg bg-signal px-6 py-3 text-center font-semibold text-white transition hover:bg-signal-dark max-md:w-full"
           >
             Schedule an Inspection
           </Link>
           <a
             href={`tel:${SITE.phone.tel}`}
-            className="rounded-lg border border-white/30 px-6 py-3 font-semibold text-white transition hover:bg-white/10"
+            className="inline-flex items-center justify-center rounded-lg border border-white/30 px-6 py-3 text-center font-semibold text-white transition hover:bg-white/10 max-md:w-full"
           >
             Call {SITE.phone.display}
           </a>

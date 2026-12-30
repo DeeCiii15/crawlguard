@@ -31,6 +31,26 @@ body {
   body {
     padding-bottom: 4.25rem;
   }
+
+  main {
+    text-align: center;
+  }
+
+  main :is(input, textarea, select) {
+    text-align: left;
+  }
+
+  main form {
+    text-align: left;
+  }
+
+  main :is(ul, ol):not([data-scroll-row]) {
+    justify-content: center;
+  }
+
+  main details summary {
+    text-align: left;
+  }
 }
 
 .container-x {

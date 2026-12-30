@@ -116,7 +116,7 @@ export function GetInspired() {
       {/* Legacy anchors from the previous "Get inspired" name. */}
       <span id="inspired" className="sr-only scroll-mt-28" />
       <span id="get-inspired" className="sr-only scroll-mt-28" />
-      <div className="container-x flex flex-wrap items-end justify-between gap-4">
+      <div className="container-x flex flex-wrap items-end justify-between gap-4 max-md:flex-col max-md:items-center max-md:text-center">
         <div>
           <h2 id="inspired-heading" className="scroll-mt-28 text-2xl font-bold text-brand-900 md:text-3xl">
             Our work

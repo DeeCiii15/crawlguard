@@ -16,12 +16,12 @@ import { socialTags } from "@/lib/seo";
 export const metadata: Metadata = {
   title: { absolute: "Waterproofing Services in Florence, SC | CrawlGuard" },
   description:
-    "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage and foundation repair are separate services.",
+    "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage services and foundation repair services are separate categories.",
   alternates: { canonical: "/" },
   ...socialTags({
     title: "Waterproofing Services in Florence, SC | CrawlGuard",
     description:
-      "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage and foundation repair are separate services.",
+      "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage services and foundation repair services are separate categories.",
     path: "/",
   }),
 };
@@ -40,7 +40,7 @@ export default function HomePage() {
           aria-hidden
         />
         <div className="container-x relative py-12 sm:py-20 md:py-28">
-          <div className="max-w-2xl">
+          <div className="max-w-2xl max-md:mx-auto max-md:text-center">
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-white/80">
               Waterproofing service · Florence, SC
             </p>
@@ -51,16 +51,16 @@ export default function HomePage() {
               CrawlGuard is a Florence waterproofing company. We stop moisture in the crawl
               space before it reaches the floors, the framing, and the air in the house.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch max-md:justify-center">
               <Link
                 href="/schedule-inspection"
-                className="rounded-lg bg-signal px-6 py-3.5 font-semibold text-white shadow-lg transition hover:bg-signal-dark"
+                className="inline-flex items-center justify-center rounded-lg bg-signal px-6 py-3.5 text-center font-semibold text-white shadow-lg transition hover:bg-signal-dark max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"
               >
                 Schedule an Inspection
               </Link>
               <a
                 href={`tel:${SITE.phone.tel}`}
-                className="rounded-lg border border-white/40 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
+                className="inline-flex items-center justify-center rounded-lg border border-white/40 px-6 py-3.5 text-center font-semibold text-white transition hover:bg-white/10 max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"
               >
                 Call {SITE.phone.display}
               </a>
@@ -146,9 +146,9 @@ export default function HomePage() {
                   downtown Florence and Timrod Park often have open soil, aging brick piers, and
                   decades of humid air that soften sills and joists. Newer homes near Irby Street
                   and Third Loop Road more often show a thin or poorly sealed liner, wet
-                  insulation, and condensation on ducts after a Pee Dee summer. Drainage and
-                  foundation repair stay on their own pages when water is standing or the
-                  structure has already moved.
+                  insulation, and condensation on ducts after a Pee Dee summer. Drainage services
+                  and foundation repair services stay on their own pages when water is standing or
+                  the structure has already moved.
                 </p>
               </div>
             </div>
@@ -175,7 +175,7 @@ export default function HomePage() {
               shot={featured.photos[0]?.shot}
               alt={featured.photos[0]?.alt}
             />
-            <div className="lg:col-span-2">
+            <div className="max-md:text-center lg:col-span-2">
               <p className="hidden text-sm font-semibold uppercase tracking-[0.18em] text-signal md:block">
                 Featured project
               </p>
@@ -204,7 +204,7 @@ export default function HomePage() {
             </div>
           </div>
           {stills.length > 0 && (
-            <div className="container-x grid gap-4 pb-8 sm:grid-cols-3">
+            <div className="container-x grid grid-cols-3 gap-2 pb-8 sm:gap-4">
               {stills.map((photo) => (
                 <div key={photo.caption} className="overflow-hidden rounded-2xl border border-black/15 bg-white shadow-lg">
                   <Photo
@@ -215,7 +215,7 @@ export default function HomePage() {
                     shot={photo.shot}
                     alt={photo.alt}
                   />
-                  <p className="px-4 py-3 text-sm font-semibold text-brand-900">{photo.caption}</p>
+                  <p className="px-2 py-2 text-center text-[11px] font-semibold text-brand-900 sm:px-4 sm:py-3 sm:text-left sm:text-sm">{photo.caption}</p>
                 </div>
               ))}
             </div>

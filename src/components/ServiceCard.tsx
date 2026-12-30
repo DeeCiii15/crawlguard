@@ -17,7 +17,7 @@ export function ServiceCard({ service }: { service: Service }) {
         className="object-cover transition duration-300 group-hover:scale-105"
       />
       <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/25" aria-hidden />
-      <span className="relative">
+      <span className="relative max-md:text-center">
         <span className="block text-lg font-bold leading-snug">{service.name}</span>
         <span className="mt-2 block text-sm leading-relaxed text-white/90">{service.lede}</span>
         <span className="mt-4 block text-sm font-semibold text-white">Learn more →</span>

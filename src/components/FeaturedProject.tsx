@@ -28,7 +28,7 @@ export function FeaturedProject({
           aspect="aspect-[16/10] md:aspect-auto md:min-h-80"
           className="rounded-none"
         />
-        <div className="flex flex-col justify-center p-7 md:p-10">
+        <div className="flex flex-col justify-center p-7 max-md:items-center max-md:text-center md:p-10">
           <p className="text-xs font-semibold uppercase tracking-wider text-brand-600">
             {project.town}, SC
             {project.placeholder && (

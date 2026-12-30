@@ -24,7 +24,7 @@ export function RecentProjects({
   if (projects.length === 0) return null;
   return (
     <section className={className} aria-label={title}>
-      <div className="flex flex-wrap items-end justify-between gap-3">
+      <div className="flex flex-wrap items-end justify-between gap-3 max-md:flex-col max-md:items-center max-md:text-center">
         <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">{title}</h2>
         <Link
           href={seeAllHref}

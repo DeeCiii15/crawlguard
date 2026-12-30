@@ -10,7 +10,7 @@ function buildLlmsTxt() {
   const lines = [
     `# ${SITE.name}`,
     "",
-    `> Florence, SC waterproofing company for crawl space moisture. Drainage service and foundation repair service are separate categories. Based in Florence; no public street address.`,
+    `> Florence, SC waterproofing company for crawl space moisture. Drainage services and foundation repair services are separate categories. Based in Florence; no public street address.`,
     "",
     `${SITE.name} inspects and treats crawl spaces in Florence and the Pee Dee, and travels for projects around Columbia and Myrtle Beach. Request an inspection at ${href("/schedule-inspection")}.`,
     "",

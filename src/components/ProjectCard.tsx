@@ -26,14 +26,14 @@ export function ProjectCard({
         className="rounded-none"
       />
       <div className="flex flex-1 flex-col p-5">
-        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600">
+        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-brand-600 max-md:justify-center">
           {project.town}, SC
           {project.placeholder && (
             <span className="rounded-full bg-signal/15 px-2 py-0.5 text-signal-dark">Sample</span>
           )}
         </div>
         <Heading className="mt-2 text-lg font-bold leading-snug text-brand-900">{project.title}</Heading>
-        <ul className="mt-3 flex flex-wrap gap-1.5">
+        <ul className="mt-3 flex flex-wrap gap-1.5 max-md:justify-center">
           {project.services.map((s) => (
             <li key={s} className="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs text-brand-800">
               {getService(s)?.name}

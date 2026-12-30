@@ -25,7 +25,7 @@ export function PageHero({
         className="object-cover object-center"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/65 to-black/45" aria-hidden />
-      <div className="container-x relative py-14 md:py-20">{children}</div>
+      <div className="container-x relative py-14 max-md:text-center md:py-20">{children}</div>
     </section>
   );
 }

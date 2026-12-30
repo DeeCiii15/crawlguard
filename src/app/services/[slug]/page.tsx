@@ -86,16 +86,16 @@ async function ServiceContent({
             {service.h1}
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-brand-100">{service.lede}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch max-md:justify-center">
             <Link
               href="/schedule-inspection"
-              className="rounded-lg bg-signal px-6 py-3.5 font-semibold text-white transition hover:bg-signal-dark"
+              className="inline-flex items-center justify-center rounded-lg bg-signal px-6 py-3.5 text-center font-semibold text-white transition hover:bg-signal-dark max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"
             >
               Schedule an Inspection
             </Link>
             <a
               href={`tel:${SITE.phone.tel}`}
-              className="rounded-lg border border-white/30 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
+              className="inline-flex items-center justify-center rounded-lg border border-white/30 px-6 py-3.5 text-center font-semibold text-white transition hover:bg-white/10 max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"
             >
               Call {SITE.phone.display}
             </a>
@@ -106,7 +106,7 @@ async function ServiceContent({
       <div className="container-x">
         {/* What it is, what's included, and a picture */}
         <section className="grid items-start gap-10 py-14 lg:grid-cols-2">
-          <div>
+          <div className="max-md:text-center">
             <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">{service.name}</h2>
             <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
               {service.intro.map((p) => (
@@ -130,7 +130,7 @@ async function ServiceContent({
                 <h3 className="font-bold text-brand-900">{service.signsHeading}</h3>
                 <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                   {service.signs.map((sign) => (
-                    <li key={sign} className="flex gap-2 text-sm text-brand-800">
+                    <li key={sign} className="flex gap-2 text-sm text-brand-800 max-md:justify-center">
                       <span aria-hidden className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-signal" />
                       {sign}
                     </li>
@@ -144,11 +144,11 @@ async function ServiceContent({
               <ul className="mt-4 space-y-5">
                 {service.steps.map((step) => (
                   <li key={step.title}>
-                    <p className="flex items-center gap-2 font-semibold text-brand-900">
+                    <p className="flex items-center gap-2 font-semibold text-brand-900 max-md:justify-center">
                       <span aria-hidden className="h-2 w-2 shrink-0 rounded-full bg-signal" />
                       {step.title}
                     </p>
-                    <p className="mt-1 pl-4 leading-relaxed text-brand-800/90">{step.body}</p>
+                    <p className="mt-1 pl-4 leading-relaxed text-brand-800/90 max-md:pl-0">{step.body}</p>
                   </li>
                 ))}
               </ul>

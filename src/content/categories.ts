@@ -24,6 +24,7 @@ export type Hub = {
     metaTitle: string;
     metaDescription: string;
     h1: string;
+    h2: string;
     lede: string;
     intro: string[];
   };
@@ -50,12 +51,12 @@ export const HUBS: readonly Hub[] = [
   },
   {
     id: "drainage",
-    label: "Drainage service",
+    label: "Drainage services",
     navLabel: "Drainage",
     href: "/service-category/drainage-service",
     description:
       "Interior crawl space drainage, sump pump installation, and sump basin and discharge for water that collects under the house.",
-    gbpName: "Drainage service",
+    gbpName: "Drainage services",
     serviceSlugs: [
       "french-drain-installation",
       "sump-pump-installation",
@@ -63,13 +64,14 @@ export const HUBS: readonly Hub[] = [
     ],
     page: {
       slug: "drainage-service",
-      metaTitle: "Drainage Service in Florence, SC",
+      metaTitle: "Drainage Services in Florence, SC",
       metaDescription:
-        "Drainage service in Florence, SC. Interior crawl space drains, sump pumps, and discharge lines that move storm water out from under the house.",
-      h1: "Drainage Service in Florence, SC",
-      lede: "Move liquid water out of the crawl space. This is drainage, separate from waterproofing and separate from foundation repair.",
+        "Drainage services in Florence, SC. Interior crawl space drains, sump pumps, and discharge lines that move storm water out from under the house.",
+      h1: "Drainage in Florence, SC",
+      h2: "Drainage Services",
+      lede: "Move liquid water out of the crawl space. This is drainage, separate from waterproofing and separate from foundation repair services.",
       intro: [
-        "Drainage service is how CrawlGuard handles water you can see: storm water and groundwater that collect under a Florence house. A waterproofing service slows vapor and humidity. It does not empty a crawl space that floods. This category covers three jobs, and only these three: an interior crawl space drain, a sump pump, and the basin and discharge line that get the water outside.",
+        "Drainage services are how CrawlGuard handles water you can see: storm water and groundwater that collect under a Florence house. Waterproofing services slow vapor and humidity. They do not empty a crawl space that floods. This category covers three jobs, and only these three: an interior crawl space drain, a sump pump, and the basin and discharge line that get the water outside.",
         "Florence lots are flat. Rain does not always run off, so it finds the low opening under the house and sits there. After a hard Pee Dee storm, that water is still under the floor the next day. A liner laid over it traps it against the wood.",
         "The drain goes where the water actually enters, not in a standard trench that ignores the crawl space. We do not call a drain an encapsulation, and we do not treat a humid crawl space with no liquid water as a drainage job. If the inspection shows vapor and summer humidity, that work belongs under waterproofing services.",
       ],
@@ -77,12 +79,12 @@ export const HUBS: readonly Hub[] = [
   },
   {
     id: "foundation",
-    label: "Foundation repair service",
+    label: "Foundation repair services",
     navLabel: "Foundation Repair",
     href: "/service-category/foundation-repair-service",
     description:
       "Foundation repair, joists, sagging floors, piers and posts, and sill and framing repair under Florence crawl-space homes.",
-    gbpName: "Foundation repair service",
+    gbpName: "Foundation repair services",
     serviceSlugs: [
       "foundation-repair",
       "structural-floor-joist-repair",
@@ -92,15 +94,16 @@ export const HUBS: readonly Hub[] = [
     ],
     page: {
       slug: "foundation-repair-service",
-      metaTitle: "Foundation Repair Service in Florence, SC",
+      metaTitle: "Foundation Repair Services in Florence, SC",
       metaDescription:
-        "Foundation repair service in Florence, SC. Joists, sagging floors, piers, posts, and sill framing under crawl-space homes, scoped separately from waterproofing.",
-      h1: "Foundation Repair Service in Florence, SC",
+        "Foundation repair services in Florence, SC. Joists, sagging floors, piers, posts, and sill framing under crawl-space homes, scoped separately from waterproofing.",
+      h1: "Foundation Repair in Florence, SC",
+      h2: "Foundation Repair Services",
       lede: "Repair the structure under a crawl-space home after moisture or settlement has already changed it.",
       intro: [
-        "Foundation repair service covers the structure under a Florence house: the foundation itself, the joists and girders, the piers and posts, the sill and rim framing, and a floor that sags because that structure moved. Waterproofing keeps a crawl space dry. Drainage moves liquid water out. Neither one lifts a floor or replaces a rotten joist. Those repairs live here, each as its own service.",
+        "Foundation repair services cover the structure under a Florence house: the foundation itself, the joists and girders, the piers and posts, the sill and rim framing, and a floor that sags because that structure moved. Waterproofing keeps a crawl space dry. Drainage moves liquid water out. Neither one lifts a floor or replaces a rotten joist. Those repairs live here, each as its own service.",
         "The houses are pier homes and brick ranches on crawl spaces. Decades of humid air, a missing ground cover, and the occasional storm take the strength out of the lumber and the mortar. The floor eases down until a door drags or a hallway dips.",
-        "We name the member that failed. A settled pier, a soft sill, and a cracked joist are different repairs, and a low floor is not automatically all three. Drying the crawl space is recommended when damp wood is why the structure failed, and that recommendation stays a waterproofing service on its own page.",
+        "We name the member that failed. A settled pier, a soft sill, and a cracked joist are different repairs, and a low floor is not automatically all three. Drying the crawl space is recommended when damp wood is why the structure failed, and that recommendation stays with waterproofing services on its own page.",
       ],
     },
   },

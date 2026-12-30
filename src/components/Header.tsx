@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { NAV_LINKS, SITE } from "@/lib/site";
 import { HUBS, PRIMARY_HUB } from "@/content/categories";
+import { MobileNav } from "@/components/MobileNav";
 
 function Logo() {
   return (
@@ -70,41 +71,7 @@ export function Header() {
             Schedule an Inspection
           </Link>
 
-          {/* Mobile menu (no JS) */}
-          <details className="relative md:hidden">
-            <summary
-              className="cursor-pointer rounded-lg border border-brand-100 px-3 py-2 text-sm font-medium text-brand-900"
-              aria-label="Menu"
-            >
-              Menu
-            </summary>
-            <div className="absolute right-0 top-full mt-2 w-64 rounded-xl border border-brand-100 bg-white p-2 shadow-xl">
-              {HUBS.map((hub) => (
-                <Link
-                  key={hub.id}
-                  href={hub.href}
-                  className="block rounded-lg px-3 py-2 text-sm font-medium text-brand-900 hover:bg-brand-50"
-                >
-                  {hub.label}
-                </Link>
-              ))}
-              <Link href="/projects" className="mt-1 block rounded-lg px-3 py-2 font-medium hover:bg-brand-50">
-                Projects
-              </Link>
-              <Link href="/service-areas" className="block rounded-lg px-3 py-2 font-medium hover:bg-brand-50">
-                Service areas
-              </Link>
-              <Link href="/#about" className="block rounded-lg px-3 py-2 font-medium hover:bg-brand-50">
-                About
-              </Link>
-              <Link
-                href="/schedule-inspection"
-                className="mt-2 block rounded-lg bg-signal px-3 py-2 text-center font-semibold text-white"
-              >
-                Schedule an Inspection
-              </Link>
-            </div>
-          </details>
+          <MobileNav />
         </div>
       </div>
     </header>

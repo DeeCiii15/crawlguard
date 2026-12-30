@@ -1,5 +1,6 @@
 import Script from "next/script";
 import { GOOGLE_REVIEWS } from "@/content/reviews";
+import { ReviewScroller } from "@/components/ReviewScroller";
 import { SITE } from "@/lib/site";
 
 /**
@@ -19,7 +20,7 @@ export function GoogleReviews() {
           href={profileUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-lg border border-brand-600 px-5 py-2.5 text-center text-sm font-semibold text-brand-700 transition hover:bg-brand-50"
+          className="inline-flex items-center justify-center rounded-lg border border-brand-600 px-5 py-2.5 text-center text-sm font-semibold leading-none text-brand-700 transition hover:bg-brand-50 max-md:w-full"
         >
           Read all reviews on Google
         </a>
@@ -29,7 +30,7 @@ export function GoogleReviews() {
           href={writeReviewUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-lg bg-brand-900 px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-brand-800"
+          className="inline-flex items-center justify-center rounded-lg bg-brand-900 px-5 py-2.5 text-center text-sm font-semibold leading-none text-white transition hover:bg-brand-800 max-md:w-full"
         >
           Leave a review
         </a>
@@ -40,7 +41,7 @@ export function GoogleReviews() {
   return (
     <section id="reviews" aria-labelledby="reviews-heading" className="relative scroll-mt-20 bg-mist">
       <div className="container-x pt-8 pb-6 max-md:pt-3">
-        <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="flex flex-wrap items-end justify-between gap-4 max-md:flex-col max-md:items-center max-md:text-center">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-signal-dark">
               Google reviews
@@ -66,11 +67,11 @@ export function GoogleReviews() {
               className="h-[28rem] w-full rounded-2xl border-0 bg-white"
             />
           ) : (
-            <ul className="grid gap-4 md:grid-cols-2 max-md:flex max-md:snap-x max-md:snap-mandatory max-md:gap-4 max-md:overflow-x-auto max-md:pb-1">
+            <ReviewScroller>
               {GOOGLE_REVIEWS.map((review) => (
                 <li
                   key={review.name}
-                  className="rounded-2xl bg-white p-6 shadow-sm max-md:w-[min(20rem,82%)] max-md:shrink-0 max-md:snap-start"
+                  className="rounded-2xl bg-white p-6 text-left shadow-sm max-md:w-[calc(100%-1.75rem)] max-md:shrink-0 max-md:snap-start max-md:text-center"
                 >
                   <p className="text-signal" aria-label={`${review.rating} stars`}>
                     {"★".repeat(review.rating)}
@@ -82,11 +83,11 @@ export function GoogleReviews() {
                   <p className="text-sm text-brand-800/70">Google review · {review.when}</p>
                 </li>
               ))}
-            </ul>
+            </ReviewScroller>
           )}
         </div>
 
-        <div className="mt-5 grid grid-cols-2 items-stretch gap-3 md:hidden">{reviewButtons}</div>
+        <div className="mt-5 flex flex-col items-stretch gap-3 md:hidden">{reviewButtons}</div>
       </div>
     </section>
   );

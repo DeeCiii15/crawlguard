@@ -79,16 +79,16 @@ async function ServiceCategoryContent({
             {hub.page.h1}
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-brand-100">{hub.page.lede}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-8 flex flex-wrap gap-3 max-md:flex-nowrap max-md:items-stretch max-md:justify-center">
             <Link
               href="/schedule-inspection"
-              className="rounded-lg bg-signal px-6 py-3.5 font-semibold text-white transition hover:bg-signal-dark"
+              className="inline-flex items-center justify-center rounded-lg bg-signal px-6 py-3.5 text-center font-semibold text-white transition hover:bg-signal-dark max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"
             >
               Schedule an Inspection
             </Link>
             <a
               href={`tel:${SITE.phone.tel}`}
-              className="rounded-lg border border-white/30 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
+              className="inline-flex items-center justify-center rounded-lg border border-white/30 px-6 py-3.5 text-center font-semibold text-white transition hover:bg-white/10 max-md:flex-1 max-md:whitespace-nowrap max-md:px-2 max-md:text-xs"
             >
               Call {SITE.phone.display}
             </a>
@@ -98,10 +98,13 @@ async function ServiceCategoryContent({
 
       <div className="container-x">
         <section className="grid items-start gap-10 py-14 lg:grid-cols-[minmax(0,1.35fr)_minmax(16rem,0.75fr)]">
-          <div className="space-y-4 text-lg leading-relaxed text-brand-800/95">
-            {hub.page.intro.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
+          <div className="max-md:text-center">
+            <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">{hub.page.h2}</h2>
+            <div className="mt-5 space-y-4 text-lg leading-relaxed text-brand-800/95">
+              {hub.page.intro.map((paragraph) => (
+                <p key={paragraph}>{paragraph}</p>
+              ))}
+            </div>
           </div>
           <div className="lg:sticky lg:top-28">
             <Photo
@@ -116,11 +119,11 @@ async function ServiceCategoryContent({
           </div>
         </section>
 
-        <section className="pb-4">
+        <section className="pb-4 max-md:text-center">
           <h2 className="text-2xl font-bold text-brand-900 md:text-3xl">
-            Services in {hub.label.toLowerCase()}
+            Services in this category
           </h2>
-          <p className="mt-2 max-w-2xl text-brand-800/85">
+          <p className="mt-2 max-w-2xl text-brand-800/85 max-md:mx-auto">
             These are the only services in this category. Each one links to its own page.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

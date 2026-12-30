@@ -153,16 +153,28 @@ export function ServiceAreaMap({ directoryLink = true }: { directoryLink?: boole
         </p>
       </div>
 
-      <div className="relative md:hidden">
-        <RoadMap className="block h-auto w-full" pinScale={1.85} map={MOBILE} />
-        <div className="pointer-events-none absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-white to-transparent" aria-hidden />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-white via-white/70 to-transparent" aria-hidden />
-        <div className="absolute left-[46%] top-[66%] z-10 w-[min(13.25rem,62%)] -translate-x-1/2 -translate-y-1/2">
-          <MapCopy compact directoryLink={directoryLink} />
+      <div className="md:hidden">
+        <div className="relative">
+          <RoadMap className="block h-auto w-full" pinScale={1.85} map={MOBILE} />
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-white to-transparent" aria-hidden />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-white via-white/70 to-transparent" aria-hidden />
+          <div className="absolute left-[46%] top-[66%] z-10 w-[min(13.25rem,62%)] -translate-x-1/2 -translate-y-1/2">
+            <MapCopy compact directoryLink={false} />
+          </div>
+          <p className="absolute bottom-1.5 right-2 z-10 text-[9px] text-brand-800/70">
+            Map data © OpenStreetMap contributors
+          </p>
         </div>
-        <p className="absolute bottom-1.5 right-2 z-10 text-[9px] text-brand-800/70">
-          Map data © OpenStreetMap contributors
-        </p>
+        {directoryLink && (
+          <div className="flex justify-center px-4 pb-5 pt-3">
+            <Link
+              href="/service-areas"
+              className="inline-flex rounded-lg bg-signal px-5 py-2.5 text-sm font-semibold text-white shadow-sm"
+            >
+              View all service areas
+            </Link>
+          </div>
+        )}
       </div>
     </section>
   );
