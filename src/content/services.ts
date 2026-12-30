@@ -79,7 +79,7 @@ export const SERVICES: Service[] = [
     ],
     localHeading: "Why Florence crawl spaces stay damp",
     local: [
-      "Florence is the work we know best. Summers here are long, hot, and humid, and rain comes hard enough to sit on flat lots and find the lowest opening under a house. A lot of homes in Florence's older neighborhoods, and a lot of the brick ranches built in the decades after, sit on vented crawl spaces. Those vents were meant to dry the space out. In this climate they often pull moist air in.",
+      "Florence is the work we know best. Summers here are long, hot, and humid, and rain comes hard enough to sit on flat lots and find the lowest opening under a house. A lot of homes near Timrod Park, and a lot of the brick ranches built in the decades after, sit on vented crawl spaces. Those vents were meant to dry the space out. In this climate they often pull moist air in.",
       "You can see the result without going under the house. A musty smell on the first floor, hardwood that cups, a floor that feels cold and damp in winter, or a humidity problem the air conditioner never quite catches. Underneath, the clues are usually wet soil, condensation on ducts and joists, fallen insulation, and wood that has started to soften.",
       "We encapsulate crawl spaces across Florence and the nearby Pee Dee towns, including Quinby, Darlington, Hartsville, Timmonsville, and Lake City, and in Columbia and Myrtle Beach. The inspection decides the scope. A Florence crawl space with ground vapor and open vents needs a different plan than one that floods when it rains.",
     ],
@@ -190,7 +190,7 @@ export const SERVICES: Service[] = [
     ],
     localHeading: "What we find under Florence houses",
     local: [
-      "In Florence, the ground under a house rarely gets a long dry season. Humid air sits over the soil, and even a crawl space that never floods can run damp enough to soften wood over the years. The houses where we see this most are older homes on piers and brick ranches with a low crawl space and a dirt floor.",
+      "In Florence, the ground under a house rarely gets a long dry season. Humid air sits over the soil, and even a crawl space that never floods can run damp enough to soften wood over the years. The houses where we see this most are older homes on piers near Palmetto Street and brick ranches with a low crawl space and a dirt floor.",
       "The usual history is a roll of thin plastic put down years ago, often during a pest treatment or a quick repair. It was not sealed at the seams, it was not run up the piers, and foot traffic and stored items tore it. From above, the house still smells a little musty. From below, most of the soil is uncovered.",
       "We install vapor barriers throughout Florence, the Pee Dee, Columbia, and Myrtle Beach. On the inspection we say plainly whether a ground cover will do the job or whether the vents and the walls need to be sealed too.",
     ],
@@ -287,7 +287,7 @@ export const SERVICES: Service[] = [
     localHeading: "Why Florence summers overwhelm a sealed crawl space",
     local: [
       "Florence humidity does not take a week off in July and August. Even a careful encapsulation still sees moisture from the ground at the edges, from plumbing, and from air that moves down from the house. Without something actively removing that moisture, humidity climbs back into the range that fogs ducts and softens wood.",
-      "We see two versions of this under Florence homes. One is a newly sealed crawl space that still smells damp because nobody sized a dryer for it. The other is a box-store dehumidifier on a board, hose disconnected, tank full, and the space as wet as the day it was plugged in.",
+      "We see two versions of this under Florence homes, including houses off Irby Street and nearer Francis Marion University. One is a newly sealed crawl space that still smells damp because nobody sized a dryer for it. The other is a box-store dehumidifier on a board, hose disconnected, tank full, and the space as wet as the day it was plugged in.",
       "We install crawl space dehumidifiers across Florence, the Pee Dee, Columbia, and the Grand Strand. When a new circuit is required, that electrical work is handled by a licensed electrician. The unit itself is placed for airflow and for a drain that actually leaves the crawl space.",
     ],
     signsHeading: "Signs the crawl space needs drying, not just sealing",
@@ -383,7 +383,7 @@ export const SERVICES: Service[] = [
     localHeading: "Why monitoring matters more in Florence",
     local: [
       "The Pee Dee's humidity swings with the season and with the storms. A crawl space that is fine on a mild week can climb quickly when dew points stay high, or after a tropical rain that leaves water under the house. If the only check is a yearly peek with a flashlight, those weeks are invisible.",
-      "Florence homeowners usually meet us after something has already announced itself: a smell, a cupping floor, a pump they can hear running constantly, or a dehumidifier they forgot was down there. Monitoring is how the next change gets caught at the reading, not at the repair.",
+      "Florence homeowners usually meet us after something has already announced itself: a smell, a cupping floor, a pump they can hear running constantly, or a dehumidifier they forgot was down there. Houses along Jeffries Creek see the same swing after a wet week. Monitoring is how the next change gets caught at the reading, not at the repair.",
       "We set up monitoring on crawl spaces across Florence and the surrounding Pee Dee towns, including homes where another company did the original encapsulation, and in Columbia and Myrtle Beach. What gets watched depends on the space: humidity at a minimum, and the equipment that is supposed to be controlling it.",
     ],
     signsHeading: "Who gets the most from monitoring",
@@ -471,7 +471,7 @@ export const SERVICES: Service[] = [
     localHeading: "How rain ends up under Florence homes",
     local: [
       "Florence gets heavy rain on ground that is often flat. Water that cannot soak in or run off moves to the low edge of the house. Crawl-space vents, gaps at the foundation, and settled soil do the rest. After a storm, homeowners find standing water under the floor, or a band of wet soil that never quite dries.",
-      "The same pattern shows up in established Florence neighborhoods and in newer lots where the yard was graded toward the house. Gutters that dump at the foundation make it worse. An interior drain is the fix when that water is already under the house.",
+      "The same pattern shows up in established neighborhoods near Dargan Street and on newer lots along Third Loop Road where the yard was graded toward the house. Gutters that dump at the foundation make it worse. An interior drain is the fix when that water is already under the house.",
       "We install interior crawl space drains across Florence, the Pee Dee, Columbia, and Myrtle Beach. On the visit we trace where the water enters the crawl space and where the discharge can leave without running back under the house.",
     ],
     signsHeading: "Signs a drain belongs in the plan",
@@ -562,8 +562,8 @@ export const SERVICES: Service[] = [
     ],
     localHeading: "Sump pumps in Florence crawl spaces",
     local: [
-      "A lot of Florence lots are too flat for water to leave a crawl space on its own. After a hard rain, or when the ground is already saturated, water comes through the vents and the foundation joints and stays. Homeowners describe a crawl space that is dry for months and then ankle-deep after one storm.",
-      "We also replace pumps that have been under these houses for years: units that short-cycle, basins full of silt, and discharge lines that pop out a foot from the foundation and soak the same soil the pump just emptied. The new installation includes where the water goes, not only the pump in the hole.",
+      "A lot of Florence lots are too flat for water to leave a crawl space on its own. After a hard rain, or when the ground is already saturated, water comes through the vents and the foundation joints and stays. Homeowners describe a crawl space that is dry for months and then ankle-deep after one storm. Low lots near Lynches River hold water the same way the in-town blocks do.",
+      "We also replace pumps that have been under these houses for years, including older installs off Palmetto Street: units that short-cycle, basins full of silt, and discharge lines that pop out a foot from the foundation and soak the same soil the pump just emptied. The new installation includes where the water goes, not only the pump in the hole.",
       "We install and replace sump pumps across Florence, the Pee Dee, Columbia, and Myrtle Beach. If the circuit is new, a licensed electrician handles the power. The basin, the pump, the check valve, and the discharge are scoped as one system.",
     ],
     signsHeading: "Signs you need a sump pump",
@@ -658,7 +658,7 @@ export const SERVICES: Service[] = [
     ],
     localHeading: "Foundation problems we see in Florence homes",
     local: [
-      "Florence houses span a wide range of construction. Older homes in established neighborhoods often sit on piers and crawl spaces. Later brick homes may have a crawl space, a slab, or a mix. The symptoms overlap, and the repairs do not. A crack in a crawl-space foundation wall, a pier that has sunk, and a slab that has settled are three different jobs.",
+      "Florence houses span a wide range of construction. Older homes near downtown Florence and Evans Street often sit on piers and crawl spaces. Later brick homes may have a crawl space, a slab, or a mix. The symptoms overlap, and the repairs do not. A crack in a crawl-space foundation wall, a pier that has sunk, and a slab that has settled are three different jobs.",
       "What they share, in this climate, is water. Heavy rain, gutters discharging at the footing, and crawl spaces that stay humid for months show up again and again when we trace a sticking door or a new crack. Treating the crack and leaving the water is how the crack reopens.",
       "We do foundation inspections and repairs across Florence, the Pee Dee, Columbia, and Myrtle Beach. The visit covers the inside, the outside grade, and the crawl space. You leave with a cause, not a list of products.",
     ],
@@ -751,7 +751,7 @@ export const SERVICES: Service[] = [
     ],
     localHeading: "Why floors sag in Florence crawl space homes",
     local: [
-      "The houses where we do this work are the crawl-space homes across Florence: older pier houses and the ranches with a low wood floor over dirt. Years of humid air, a missing or torn ground cover, and the occasional storm that leaves water under the house take the strength out of the lumber. The floor does not fail on a Tuesday. It eases down until furniture rolls and trim no longer meets the floor.",
+      "The houses where we do this work are the crawl-space homes across Florence: older pier houses near Lucas Street and the ranches with a low wood floor over dirt. Years of humid air, a missing or torn ground cover, and the occasional storm that leaves water under the house take the strength out of the lumber. The floor does not fail on a Tuesday. It eases down until furniture rolls and trim no longer meets the floor.",
       "Sometimes the wood is still sound and a pier or a masonry support has settled. Sometimes both have happened, and the low spot in the hallway is sitting over a girder that is rotten at one end and unsupported at the other. The crawl space tells us which, and the repair follows that, not a standard package of jacks.",
       "We repair sagging floors across Florence, the Pee Dee, Columbia, and Myrtle Beach. If your home is on a concrete slab rather than a crawl space, tell us. That is a different kind of leveling, and we would rather say so before a visit than after.",
     ],

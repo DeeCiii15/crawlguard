@@ -26,10 +26,10 @@ export function Footer() {
           {SITE.email.address}
         </a>
       </div>
-      <div className="container-x hidden items-start gap-10 py-14 md:grid md:grid-cols-3">
-        <div>
-          <p className="text-sm font-semibold uppercase tracking-wider text-signal">Services</p>
-          <ul className="mt-4 space-y-2 text-sm">
+      <div className="container-x hidden items-start justify-center gap-12 py-14 md:flex lg:gap-16">
+        <div className="flex w-56 flex-col items-center">
+          <p className="text-center text-sm font-semibold uppercase tracking-wider text-signal">Services</p>
+          <ul className="mt-4 space-y-2 text-left text-sm">
             {HUBS.map((hub) => (
               <li key={hub.id}>
                 <Link href={hub.href} className="hover:text-white">
@@ -40,7 +40,7 @@ export function Footer() {
           </ul>
         </div>
 
-        <div className="flex flex-col items-center text-center">
+        <div className="flex w-64 flex-col items-center text-center">
           <Link href="/" aria-label={SITE.name} className="inline-block rounded-lg bg-white px-3 py-2">
             <Image src="/logo-nav.png" alt={SITE.name} width={271} height={190} className="h-20 w-auto" />
           </Link>
@@ -55,9 +55,9 @@ export function Footer() {
           </a>
         </div>
 
-        <div className="text-right">
-          <p className="text-sm font-semibold uppercase tracking-wider text-signal">Get started</p>
-          <ul className="mt-4 space-y-2 text-sm">
+        <div className="flex w-56 flex-col items-center">
+          <p className="text-center text-sm font-semibold uppercase tracking-wider text-signal">Get started</p>
+          <ul className="mt-4 space-y-2 text-left text-sm">
             <li>
               <Link href="/schedule-inspection" className="hover:text-white">
                 Schedule an inspection

@@ -75,7 +75,7 @@ export function Cta({
         </>
       )}
       <div className="relative">
-        <h2 className="max-w-2xl text-2xl font-bold md:text-3xl">{title}</h2>
+        <h2 className="text-2xl font-bold md:text-3xl">{title}</h2>
         <div className="mt-6 flex flex-wrap gap-3 max-md:mt-4 max-md:flex-col max-md:items-stretch">
           <Link
             href="/schedule-inspection"

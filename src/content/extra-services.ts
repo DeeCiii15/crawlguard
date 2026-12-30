@@ -23,7 +23,7 @@ export const EXTRA_SERVICES: Service[] = [
     ],
     localHeading: "The repairs we see under Florence houses",
     local: [
-      "In the older blocks around downtown Florence, a lot of crawl spaces have been visited before. Someone laid thin plastic, hung insulation, or set a household dehumidifier under the house. Years of humid Pee Dee air and the occasional storm pulled that work apart.",
+      "In the older blocks around downtown Florence, and in Quinby just outside town, a lot of crawl spaces have been visited before. Someone laid thin plastic, hung insulation, or set a household dehumidifier under the house. Years of humid Pee Dee air and the occasional storm pulled that work apart.",
       "The repair starts with what is actually broken. A torn sheet along one wall is not the same job as a crawl space that floods and has never been sealed. The inspection is what keeps those from being sold as the same project.",
     ],
     signsHeading: "Signs the crawl space needs a repair, not a new system",
@@ -88,8 +88,8 @@ export const EXTRA_SERVICES: Service[] = [
     ],
     localHeading: "Why moisture control is a Florence problem",
     local: [
-      "Florence summers are long, hot, and humid, and the rain does not need a steep hill to find a crawl space. A lot of houses along Irby Street were built with vents and a dirt floor. Those vents were meant to dry the space. On a Pee Dee afternoon they often do the opposite.",
-      "The first sign is usually in the living space: a musty first floor, windows that sweat, or an air conditioner that never quite catches the humidity. Under the house, the wood is damp, the ducts sweat, and any old plastic has pulled away from the piers. Moisture control starts with those readings, not with a standard kit.",
+      "Florence summers are long, hot, and humid, and the rain does not need a steep hill to find a crawl space. A lot of houses along Irby Street, and rentals nearer Florence-Darlington Technical College, were built with vents and a dirt floor. Those vents were meant to dry the space. On a Pee Dee afternoon they often do the opposite.",
+      "The first sign is usually in the living space: a musty first floor, windows that sweat, or an air conditioner that never quite catches the humidity. The same damp crawl spaces show up in Quinby. Under the house, the wood is damp, the ducts sweat, and any old plastic has pulled away from the piers. Moisture control starts with those readings, not with a standard kit.",
     ],
     signsHeading: "Signs the crawl space is losing the fight with moisture",
     signs: [
@@ -153,8 +153,8 @@ export const EXTRA_SERVICES: Service[] = [
     ],
     localHeading: "What growth looks like under a Florence house",
     local: [
-      "Around Timrod Park, the pattern is familiar. Open vents, a dirt floor, and a long humid summer leave a dark film on the joists and a smell that reaches the first floor. The same houses show it again after a wet spring, because the moisture never left.",
-      "We evaluate the crawl space and take moisture readings so the recommendation is tied to a source. A stain on one girder over a plumbing leak is a different finding from widespread growth on every joist in a vented space. Florence's climate makes the second one common. The evaluation is how we tell them apart.",
+      "Around Timrod Park, and in older houses off Palmetto Street, the pattern is familiar. Open vents, a dirt floor, and a long humid summer leave a dark film on the joists and a smell that reaches the first floor. The same houses show it again after a wet spring, because the moisture never left.",
+      "We evaluate the crawl space and take moisture readings so the recommendation is tied to a source. A stain on one girder over a plumbing leak is a different finding from widespread growth on every joist in a vented space. Florence's climate, and the same humidity in Quinby, makes the second one common. The evaluation is how we tell them apart.",
     ],
     signsHeading: "Reasons to evaluate the crawl space",
     signs: [
@@ -218,8 +218,8 @@ export const EXTRA_SERVICES: Service[] = [
     ],
     localHeading: "Where Florence joists fail",
     local: [
-      "Crawl-space houses in West Florence often have joists that have lived for decades over bare dirt and open vents. Humid air and a torn ground cover keep the wood damp. The failure shows up as a soft spot in a hallway, a crack along a girder, or a joist that was notched for a duct and never reinforced.",
-      "We also find girders that span too far between supports, or a patch from an earlier remodel that is carrying a wall it was never sized for. The crawl space tells us which member failed. The repair follows that member.",
+      "Crawl-space houses in West Florence, including older blocks near Evans Street, often have joists that have lived for decades over bare dirt and open vents. Humid air and a torn ground cover keep the wood damp. The failure shows up as a soft spot in a hallway, a crack along a girder, or a joist that was notched for a duct and never reinforced.",
+      "We also find girders that span too far between supports, or a patch from an earlier remodel that is carrying a wall it was never sized for. Houses in Darlington show the same failed members. The crawl space tells us which member failed. The repair follows that member.",
     ],
     signsHeading: "Signs a joist or girder needs repair",
     signs: [
@@ -283,7 +283,7 @@ export const EXTRA_SERVICES: Service[] = [
     ],
     localHeading: "Piers under Florence crawl spaces",
     local: [
-      "Older pier houses toward Timrod Park often sit on masonry piers that have been in damp soil for decades. Those piers settle when the ground under them moves or the mortar turns to sand.",
+      "Older pier houses toward Timrod Park, and similar houses in Quinby, often sit on masonry piers that have been in damp soil for decades. Those piers settle when the ground under them moves or the mortar turns to sand.",
       "A leaning pier near the front porch, or a wood post that is sound at the top and soft where it meets the dirt, is a support problem. It shows up inside as a low spot that lines up with that pier, not as a crack running the length of a joist.",
     ],
     signsHeading: "Signs a pier or post has stopped carrying the beam",
@@ -348,7 +348,7 @@ export const EXTRA_SERVICES: Service[] = [
     ],
     localHeading: "Sills in Florence's crawl-space houses",
     local: [
-      "Brick ranches in Quinby often have sill plates that have been against damp masonry for decades. A missing ground cover and open vents keep the rim joist in humid air. The damage hides behind insulation until the baseboard gaps or the floor feels soft along an outside wall.",
+      "Brick ranches in Quinby, and similar houses along Cashua Drive, often have sill plates that have been against damp masonry for decades. A missing ground cover and open vents keep the rim joist in humid air. The damage hides behind insulation until the baseboard gaps or the floor feels soft along an outside wall.",
       "The same edge failure shows up where the grade outside is high and the crawl space wall stays shaded and wet. The repair is the lumber. Improving the grade or adding a drain, when water is the reason the sill stays wet, is drainage, and it is scoped separately.",
     ],
     signsHeading: "Signs the sill or rim framing has failed",
@@ -413,8 +413,8 @@ export const EXTRA_SERVICES: Service[] = [
     ],
     localHeading: "Where Florence crawl space water has to go",
     local: [
-      "Flat lots around Florence do not shed water quickly. After a hard rain, the lowest point is often under the house. A basin at that low point is what lets an interior drain and a pump do any good.",
-      "The discharge has to leave the foundation. We see lines that end a foot from the wall, or that empty into a yard that slopes back toward the crawl space. On the older in-town lots, the space to run a line can be tight. The route is part of the job, chosen so the water daylights away from the house.",
+      "Flat lots around Florence, including low ground near Jeffries Creek, do not shed water quickly. After a hard rain, the lowest point is often under the house. A basin at that low point is what lets an interior drain and a pump do any good.",
+      "The discharge has to leave the foundation. We see lines that end a foot from the wall, or that empty into a yard that slopes back toward the crawl space. On the older in-town lots, and on tighter lots in Quinby, the space to run a line can be tight. The route is part of the job, chosen so the water daylights away from the house.",
     ],
     signsHeading: "Signs the basin or the discharge is the problem",
     signs: [

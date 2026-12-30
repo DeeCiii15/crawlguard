@@ -4,7 +4,6 @@ import Link from "next/link";
 import { MARKETS } from "@/content/markets";
 import { HUBS } from "@/content/categories";
 import { Cta } from "@/components/Cta";
-import { PageHero } from "@/components/PageHero";
 import { ServiceAreaMap } from "@/components/ServiceAreaMap";
 import { HUB_IMAGES, SERVICE_AREA_HERO } from "@/lib/heroes";
 import { pageTitle, socialTags } from "@/lib/seo";
@@ -26,11 +25,7 @@ export const metadata: Metadata = {
 export default function ServiceAreasPage() {
   return (
     <>
-      <PageHero image={SERVICE_AREA_HERO}>
-        <h1 className="max-w-3xl text-3xl font-extrabold text-white md:text-5xl">
-          Areas we serve
-        </h1>
-      </PageHero>
+      <ServiceAreaMap directoryLink={false} pageTitle />
 
       <div className="container-x py-14">
         <section aria-label="Areas we serve">
@@ -52,8 +47,6 @@ export default function ServiceAreasPage() {
           </div>
         </section>
       </div>
-
-      <ServiceAreaMap directoryLink={false} />
 
       <div className="container-x py-14">
         <section>

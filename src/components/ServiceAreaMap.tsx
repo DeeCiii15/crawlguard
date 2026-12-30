@@ -149,12 +149,19 @@ function MapCopy({
 export function ServiceAreaMap({
   directoryLink = true,
   sectionLabel = false,
+  pageTitle = false,
 }: {
   directoryLink?: boolean;
   sectionLabel?: boolean;
+  pageTitle?: boolean;
 }) {
   return (
     <section id="service-areas" aria-label="Areas we serve" className="relative isolate overflow-hidden bg-white">
+      {pageTitle && (
+        <h1 className="pointer-events-none absolute left-1/2 top-4 z-20 w-[90%] -translate-x-1/2 text-center text-3xl font-extrabold text-brand-900 drop-shadow-[0_1px_10px_rgba(255,255,255,0.95)] md:top-8 md:w-auto md:text-5xl">
+          Areas we serve
+        </h1>
+      )}
       {sectionLabel && (
         <div className="container-x hidden pb-3 pt-8 md:block">
           <h2 className="text-sm font-semibold uppercase tracking-[0.18em] text-signal">Areas we serve</h2>
@@ -173,7 +180,7 @@ export function ServiceAreaMap({
       </div>
 
       <div className="md:hidden">
-        {sectionLabel ? (
+        {pageTitle ? null : sectionLabel ? (
           <h2 className="container-x pb-3 pt-6 text-center text-sm font-semibold uppercase tracking-[0.18em] text-signal">
             Areas we serve
           </h2>
