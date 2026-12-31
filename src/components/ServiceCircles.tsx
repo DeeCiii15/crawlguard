@@ -75,6 +75,12 @@ const CATEGORY_FOCUS: Record<Hub["id"], string> = {
   restoration: "object-center",
 };
 
+const DESKTOP_STACK: Record<number, string> = {
+  0: "md:translate-x-[calc(100%+1rem)]",
+  1: "md:translate-x-0",
+  2: "md:-translate-x-[calc(100%+1rem)]",
+};
+
 export function CategoryBand({ hubs }: { hubs: readonly Hub[] }) {
   const band = useRef<HTMLUListElement>(null);
   const [phase, setPhase] = useState<"idle" | "ready" | "in">("idle");
@@ -104,45 +110,54 @@ export function CategoryBand({ hubs }: { hubs: readonly Hub[] }) {
 
   return (
     <div className="container-x py-10">
-      <ul ref={band} className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6">
-        {hubs.map((hub, index) => (
-          <li
-            key={hub.id}
-            className={`transition-transform duration-1000 ease-out ${
-              phase === "ready"
-                ? index === hubs.length - 1
-                  ? "translate-x-[110%]"
-                  : "-translate-x-[110%]"
-                : "translate-x-0"
-            }`}
-            style={{ transitionDelay: phase === "in" ? `${index * 140}ms` : "0ms" }}
-          >
-            <Link
-              href={hub.href}
-              className="group block cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-signal"
+      <ul
+        ref={band}
+        className="mx-auto grid max-w-5xl grid-cols-1 gap-4 md:grid-cols-3 md:gap-4"
+      >
+        {hubs.map((hub, index) => {
+          const fromRight = hubs.length - 1 - index;
+          return (
+            <li
+              key={hub.id}
+              className={`transition-transform duration-700 ease-out motion-reduce:transition-none ${
+                phase === "ready"
+                  ? `${index === hubs.length - 1 ? "max-md:translate-x-[110%]" : "max-md:-translate-x-[110%]"} ${DESKTOP_STACK[index] ?? "md:translate-x-0"}`
+                  : "translate-x-0"
+              } ${phase === "in" ? "max-md:[transition-delay:var(--mobile-delay)] md:[transition-delay:var(--desktop-delay)]" : ""}`}
+              style={{
+                ["--mobile-delay" as string]: `${index * 140}ms`,
+                ["--desktop-delay" as string]: `${fromRight * 140}ms`,
+                transitionDelay: phase === "in" ? undefined : "0ms",
+                zIndex: phase === "ready" ? index + 1 : undefined,
+              }}
             >
-              <span className="relative block aspect-[16/9] overflow-hidden bg-brand-900">
-                <Image
-                  src={PHOTOS[hub.id]}
-                  alt=""
-                  fill
-                  sizes="(min-width: 768px) 36rem, 100vw"
-                  className={`object-cover transition duration-300 group-hover:scale-105 ${CATEGORY_FOCUS[hub.id]}`}
-                />
-                <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent" aria-hidden />
-                <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-5 py-4 text-white">
-                  <span className="min-w-0">
-                    <span className="block text-xl font-bold underline-offset-4 group-hover:underline md:text-2xl">{hub.label}</span>
-                    <span className="mt-1 block text-sm leading-snug text-white/90">{CATEGORY_LINE[hub.id]}</span>
-                  </span>
-                  <span className="shrink-0 whitespace-nowrap text-sm font-semibold text-white/90 underline-offset-4 group-hover:text-white group-hover:underline">
-                    View →
+              <Link
+                href={hub.href}
+                className="group block cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-signal"
+              >
+                <span className="relative block aspect-[16/9] overflow-hidden bg-brand-900 md:aspect-square">
+                  <Image
+                    src={PHOTOS[hub.id]}
+                    alt=""
+                    fill
+                    sizes="(min-width: 768px) 20rem, 100vw"
+                    className={`object-cover transition duration-300 group-hover:scale-105 ${CATEGORY_FOCUS[hub.id]}`}
+                  />
+                  <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent" aria-hidden />
+                  <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-5 py-4 text-white md:px-4 md:py-3">
+                    <span className="min-w-0">
+                      <span className="block text-xl font-bold underline-offset-4 group-hover:underline md:text-lg lg:text-xl">{hub.label}</span>
+                      <span className="mt-1 block text-sm leading-snug text-white/90">{CATEGORY_LINE[hub.id]}</span>
+                    </span>
+                    <span className="shrink-0 whitespace-nowrap text-sm font-semibold text-white/90 underline-offset-4 group-hover:text-white group-hover:underline">
+                      View →
+                    </span>
                   </span>
                 </span>
-              </span>
-            </Link>
-          </li>
-        ))}
+              </Link>
+            </li>
+          );
+        })}
       </ul>
     </div>
   );

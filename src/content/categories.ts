@@ -125,8 +125,8 @@ export const HUBS: readonly Hub[] = [
       h2: "Water Damage and Restoration",
       lede: "Clean and restore a crawl space after water or mold has already changed the wood and the air under the house.",
       intro: [
-        "Water damage and restoration is the category for a Florence crawl space that has already been wet or moldy, not only for keeping the next season dry. Waterproofing slows vapor and humidity. Drainage moves standing water out. This category covers the cleanup and restoration that follows when water or growth has already marked the wood, the soil, and the air under the house.",
-        "The service in this category is mold cleanup and restoration. We clean growth and residue from the framing and the crawl space surfaces, then restore the space so it can stay in use. Drying the crawl space, closing vents, or repairing soft wood still belong to their own services when the inspection shows that work is also needed.",
+        "Water damage and mold damage both show up under Florence houses after a leak, a storm, or a long humid season. The wood stays wet, the joists stain, and the first floor can smell musty. Waterproofing slows vapor and humidity. Drainage moves standing water out. When the crawl space has already been marked, the work is to clean what the water or the growth left behind and restore the space so it can stay in use.",
+        "Mold cleanup and restoration is that work. We clean growth and residue from the framing and the crawl space surfaces, then restore the framing so it can be inspected, dried, and kept in service. Drying the crawl space, closing vents, or repairing soft wood still belong with their own services when the inspection shows that work is also needed.",
         "Florence summers keep crawl spaces humid, and a storm can leave water under a house that was dry the week before. Homes near Timrod Park and out toward Quinby show the same pattern: damp wood, a musty first floor, and growth that returns if the moisture is left in place. Cleanup is scoped to what we find. It is not sold as a substitute for drainage or encapsulation.",
       ],
     },
