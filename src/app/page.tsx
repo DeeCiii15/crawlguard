@@ -19,12 +19,12 @@ import { socialTags } from "@/lib/seo";
 export const metadata: Metadata = {
   title: { absolute: "Waterproofing Services in Florence, SC | CrawlGuard" },
   description:
-    "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage services and foundation repair services are separate categories.",
+    "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage services, foundation repair services, and water damage and restoration are separate categories.",
   alternates: { canonical: "/" },
   ...socialTags({
     title: "Waterproofing Services in Florence, SC | CrawlGuard",
     description:
-      "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage services and foundation repair services are separate categories.",
+      "Florence waterproofing for crawl spaces: encapsulation, repair, moisture control, vapor barriers, dehumidification, monitoring, and mold and moisture evaluation. Drainage services, foundation repair services, and water damage and restoration are separate categories.",
     path: "/",
   }),
 };
@@ -152,9 +152,10 @@ export default function HomePage() {
                   downtown Florence and Timrod Park often have open soil, aging brick piers, and
                   decades of humid air that soften sills and joists. Newer homes near Irby Street
                   and Third Loop Road more often show a thin or poorly sealed liner, wet
-                  insulation, and condensation on ducts after a Pee Dee summer. Drainage services
-                  and foundation repair services stay on their own pages when water is standing or
-                  the structure has already moved.
+                  insulation, and condensation on ducts after a Pee Dee summer. Drainage services,
+                  foundation repair services, and water damage and restoration stay on their own
+                  pages when water is standing, the structure has moved, or the crawl space needs
+                  mold cleanup.
                 </p>
               </div>
             </div>

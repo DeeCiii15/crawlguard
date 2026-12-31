@@ -16,6 +16,7 @@ const PHOTOS: Record<string, string> = {
   "crawl-space-mold-and-moisture-evaluation": "/circles/crawl-space-mold-and-moisture-evaluation.jpg",
   drainage: "/circles/drainage.jpg",
   foundation: "/circles/foundation.jpg",
+  restoration: "/circles/water-damage.jpg",
 };
 
 function PhotoButton({ src, size }: { src: string; size: string }) {
@@ -64,12 +65,14 @@ const CATEGORY_LINE: Record<Hub["id"], string> = {
   waterproofing: "",
   drainage: "Drains, sump pumps, and a way out for the water.",
   foundation: "Joists, piers, sills, and floors that have moved.",
+  restoration: "Mold cleanup and restoration after water or growth.",
 };
 
 const CATEGORY_FOCUS: Record<Hub["id"], string> = {
   waterproofing: "object-center",
   drainage: "object-[center_58%]",
   foundation: "object-[28%_center]",
+  restoration: "object-center",
 };
 
 export function CategoryBand({ hubs }: { hubs: readonly Hub[] }) {
@@ -107,7 +110,7 @@ export function CategoryBand({ hubs }: { hubs: readonly Hub[] }) {
             key={hub.id}
             className={`transition-transform duration-1000 ease-out ${
               phase === "ready"
-                ? hub.id === "foundation"
+                ? index === hubs.length - 1
                   ? "translate-x-[110%]"
                   : "-translate-x-[110%]"
                 : "translate-x-0"

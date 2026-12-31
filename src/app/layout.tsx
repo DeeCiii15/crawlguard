@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE.name}`,
   },
   description:
-    "CrawlGuard is a Florence, SC waterproofing company for crawl space moisture. Drainage services and foundation repair services are separate categories.",
+    "CrawlGuard is a Florence, SC waterproofing company for crawl space moisture. Drainage services, foundation repair services, and water damage and restoration are separate categories.",
   // The site stays out of search results until ALLOW_INDEXING=true is set at launch.
   robots: SITE.allowIndexing ? { index: true, follow: true } : { index: false, follow: false },
   openGraph: {
@@ -39,14 +39,14 @@ export const metadata: Metadata = {
     ...socialTags({
       title: `${SITE.name} | Waterproofing Services in Florence, SC`,
       description:
-        "CrawlGuard is a Florence, SC waterproofing company for crawl space moisture. Drainage services and foundation repair services are separate categories.",
+        "CrawlGuard is a Florence, SC waterproofing company for crawl space moisture. Drainage services, foundation repair services, and water damage and restoration are separate categories.",
       path: "/",
     }).openGraph,
   },
   twitter: socialTags({
     title: `${SITE.name} | Waterproofing Services in Florence, SC`,
     description:
-      "CrawlGuard is a Florence, SC waterproofing company for crawl space moisture. Drainage services and foundation repair services are separate categories.",
+      "CrawlGuard is a Florence, SC waterproofing company for crawl space moisture. Drainage services, foundation repair services, and water damage and restoration are separate categories.",
     path: "/",
   }).twitter,
 };
@@ -75,7 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               closes: entry.closes,
             })),
             description:
-              "Florence, SC waterproofing for crawl spaces. Drainage services and foundation repair services are separate categories.",
+              "Florence, SC waterproofing for crawl spaces. Drainage services, foundation repair services, and water damage and restoration are separate categories.",
             logo: `${SITE.url}/logo.png`,
             image: `${SITE.url}/hero-encapsulation.jpg`,
             // Service-area business: intentionally no street address.

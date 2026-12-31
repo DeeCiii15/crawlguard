@@ -27,7 +27,7 @@ export function Footer() {
         </a>
       </div>
       <div className="container-x hidden items-start justify-center gap-12 py-14 md:flex lg:gap-16">
-        <div className="flex w-56 flex-col items-center">
+        <div className="flex w-64 flex-col items-center">
           <p className="text-center text-sm font-semibold uppercase tracking-wider text-signal">Services</p>
           <ul className="mt-4 space-y-2 text-left text-sm">
             {HUBS.map((hub) => (
@@ -55,7 +55,7 @@ export function Footer() {
           </a>
         </div>
 
-        <div className="flex w-56 flex-col items-center">
+        <div className="flex w-64 flex-col items-center">
           <p className="text-center text-sm font-semibold uppercase tracking-wider text-signal">Get started</p>
           <ul className="mt-4 space-y-2 text-left text-sm">
             <li>

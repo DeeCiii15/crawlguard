@@ -111,7 +111,9 @@ async function ServiceCategoryContent({
               alt={
                 hub.id === "drainage"
                   ? "Water and drainage work under a crawl-space house"
-                  : "Foundation framing and supports under a crawl-space house"
+                  : hub.id === "restoration"
+                    ? "Water-damaged crawl space framing and foundation wall"
+                    : "Foundation framing and supports under a crawl-space house"
               }
               aspect="aspect-[3/4]"
             />

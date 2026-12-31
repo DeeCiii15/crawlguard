@@ -15,17 +15,20 @@ export const SERVICE_HEROES: Record<string, string> = {
   "structural-floor-joist-repair": "/heroes/joist-repair.jpg",
   "pier-and-post-repair": "/heroes/pier-post.jpg",
   "sill-and-framing-repair": "/heroes/sill-framing.jpg",
+  "mold-cleanup-and-restoration": "/heroes/mold-cleanup.jpg",
 };
 
 export const CATEGORY_HEROES: Record<string, string> = {
   "drainage-service": "/heroes/drainage.jpg",
   "foundation-repair-service": "/heroes/foundation.jpg",
+  "water-damage-restoration": "/heroes/water-damage.jpg",
 };
 
 export const HUB_IMAGES: Record<string, string> = {
   waterproofing: "/hero-encapsulation.jpg",
   drainage: "/heroes/drainage.jpg",
   foundation: "/heroes/foundation.jpg",
+  restoration: "/heroes/water-damage.jpg",
 };
 
 export const SERVICE_AREA_HERO = "/heroes/service-areas.jpg";
@@ -49,6 +52,7 @@ export const SERVICE_PHOTOS: Record<string, string> = {
   "structural-floor-joist-repair": "/services/structural-floor-joist-repair.jpg",
   "pier-and-post-repair": "/services/pier-and-post-repair.jpg",
   "sill-and-framing-repair": "/services/sill-and-framing-repair.jpg",
+  "mold-cleanup-and-restoration": "/services/mold-cleanup-and-restoration.jpg",
 };
 
 export function serviceHero(slug: string) {

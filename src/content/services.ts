@@ -12,7 +12,7 @@ import { EXTRA_SERVICES } from "./extra-services";
  * so the pages are not the same paragraph with the city swapped.
  */
 
-export type ServiceGroup = "moisture" | "water" | "structure";
+export type ServiceGroup = "moisture" | "water" | "structure" | "restoration";
 
 export type Faq = { q: string; a: string };
 
@@ -20,7 +20,11 @@ export type Service = {
   slug: string;
   name: string;
   group: ServiceGroup;
-  gbpCategory: "Waterproofing service" | "Drainage service" | "Foundation repair service";
+  gbpCategory:
+    | "Waterproofing service"
+    | "Drainage service"
+    | "Foundation repair service"
+    | "Water damage and restoration";
   /** <= 300 chars, paste into the GBP service entry. */
   gbpDescription: string;
   metaTitle: string;
@@ -56,6 +60,10 @@ export const GROUPS: Record<ServiceGroup, { title: string; blurb: string }> = {
   structure: {
     title: "Foundation & floors",
     blurb: "Stabilize and restore what moisture and settling have affected.",
+  },
+  restoration: {
+    title: "Water damage and restoration",
+    blurb: "Clean and restore crawl spaces after water or mold has already damaged them.",
   },
 };
 

@@ -149,7 +149,7 @@ export const EXTRA_SERVICES: Service[] = [
     lede: "Look at visible growth under the house, find the moisture feeding it, and recommend the waterproofing step that deals with the cause.",
     intro: [
       "A crawl space mold and moisture evaluation is an inspection of what is growing, where it is growing, and why the wood or the soil stays wet enough for it to continue. Visible growth on joists, girders, or the subfloor is common in Florence crawl spaces that were vented and left over bare dirt. The evaluation names the moisture source. The recommendation is the waterproofing work that removes that source.",
-      "This is not a mold-remediation company, and the visit is not a cleaning sold as a cure. Wiping growth off wet wood leaves the next season's growth with the same water. If the cause is humid air and soil vapor, the next step is moisture control, a vapor barrier, dehumidification, or encapsulation. If the cause is standing water or a failed beam, that is a different service, scoped on its own page, and we keep those recommendations separate.",
+      "This visit is an evaluation, not the cleanup itself. Wiping growth off wet wood leaves the next season's growth with the same water. If the cause is humid air and soil vapor, the next step is moisture control, a vapor barrier, dehumidification, or encapsulation. If the growth needs to come off the wood, mold cleanup and restoration is a separate service. If the cause is standing water or a failed beam, that is a different service, scoped on its own page, and we keep those recommendations separate.",
     ],
     localHeading: "What growth looks like under a Florence house",
     local: [
@@ -187,7 +187,7 @@ export const EXTRA_SERVICES: Service[] = [
     faqs: [
       {
         q: "Do you remove mold from crawl spaces?",
-        a: "We evaluate visible growth and the moisture feeding it. The work we do is the waterproofing that takes that moisture away. We are not a mold-remediation company, and cleaning the surface without drying the space is not the service.",
+        a: "This page is the evaluation. Mold cleanup and restoration is a separate service when growth needs to come off the wood. Cleaning the surface without drying the space still leaves the next season's growth with the same water, so the moisture source is named either way.",
       },
       {
         q: "Is every dark stain in a Florence crawl space mold?",
@@ -456,6 +456,73 @@ export const EXTRA_SERVICES: Service[] = [
       {
         q: "Do you wire the pump?",
         a: "A licensed electrician handles the circuit. We set the basin and the discharge so the pump has water to move and somewhere to send it.",
+      },
+    ],
+    related: [],
+  },
+  {
+    slug: "mold-cleanup-and-restoration",
+    name: "Mold Cleanup and Restoration",
+    group: "restoration",
+    gbpCategory: "Water damage and restoration",
+    gbpDescription:
+      "Mold cleanup and restoration in Florence, SC. We clean growth and residue from crawl space framing and surfaces, then restore the space after water or mold has already damaged it.",
+    metaTitle: "Mold Cleanup and Restoration in Florence, SC",
+    metaDescription:
+      "Mold cleanup and restoration in Florence, SC. Clean growth from crawl space framing and restore the space after water or mold has already damaged it.",
+    h1: "Mold Cleanup and Restoration in Florence, SC",
+    lede: "Clean mold and residue from the crawl space, then restore the framing and surfaces so the space can stay in use.",
+    intro: [
+      "Mold cleanup and restoration is the work of removing growth and residue from a crawl space after water or humidity has already left it on the wood. Joists, girders, the subfloor, and the foundation wall can all hold a dark film. The cleanup takes that material off the surfaces we can reach. Restoration puts the space back in a condition where the framing can be inspected, dried, and kept in service.",
+      "This is separate from a mold and moisture evaluation. The evaluation names what is growing and why the wood stays wet. Cleanup is the step that removes the growth. It is also separate from encapsulation. Sealing a crawl space slows new moisture. It does not, by itself, take existing growth off the lumber.",
+      "We clean what the inspection shows. A stain on one girder over a leak is a different job from growth across every joist in a vented space. If the wood is already soft, structural repair is named as its own service. If water is still entering, drainage is named as its own service. Cleanup does not replace either one.",
+    ],
+    localHeading: "Mold cleanup under Florence crawl spaces",
+    local: [
+      "Florence crawl spaces stay humid for long stretches, and growth often shows up on the underside of the floor before anyone sees it from the rooms above. Older houses near downtown Florence and along Cherokee Road often have vented spaces over bare dirt. After a wet season, the joists can carry a dark film and the first floor can smell musty.",
+      "The cleanup follows the wood that is actually affected. We do not treat every crawl space as the same job. A few stained boards near a plumbing leak, and a whole floor system that stayed damp through a Pee Dee summer, need different scopes. The inspection is what sets that scope.",
+      "We provide mold cleanup and restoration across Florence, the Pee Dee, Columbia, and Myrtle Beach. Florence stays the core of the work. Columbia and Myrtle Beach are regular service areas.",
+    ],
+    signsHeading: "Signs the crawl space needs cleanup, not only an inspection",
+    signs: [
+      "Visible growth on joists, girders, or the underside of the floor",
+      "A musty smell that stays after the crawl space has been looked at",
+      "Growth that came back after a surface wipe",
+      "Dark residue on wood that is still sound enough to keep",
+      "A crawl space that stayed wet after a storm and now shows staining",
+      "Allergy or humidity complaints tied to the lowest floor",
+    ],
+    stepsHeading: "What's included",
+    steps: [
+      {
+        title: "A look at the growth and the wood",
+        body: "We note where growth is visible, which members are affected, and whether the wood is still sound. Soft lumber is a structural finding, and that repair stays its own service.",
+      },
+      {
+        title: "Cleanup of the affected surfaces",
+        body: "Growth and residue come off the framing and crawl space surfaces in the scoped area. Debris from the work is removed from the crawl space.",
+      },
+      {
+        title: "The moisture, named separately",
+        body: "If the crawl space is still wet or humid, we say so. Waterproofing, drainage, and drying stay their own services. Cleanup does not dry the space by itself.",
+      },
+    ],
+    photoShot:
+      "Crawl space floor joists after mold cleanup, with wood grain visible and a faint remaining water stain beside a brick pier.",
+    bridgesHeading: "Cleanup stays with restoration",
+    bridges: [],
+    faqs: [
+      {
+        q: "Is mold cleanup the same as a mold and moisture evaluation?",
+        a: "No. The evaluation inspects visible growth and names the moisture feeding it. Cleanup removes growth and residue from the crawl space. Some houses need the evaluation first. Some already know the growth is there and need the cleanup.",
+      },
+      {
+        q: "Will encapsulation replace mold cleanup?",
+        a: "No. Encapsulation slows new moisture. Growth already on the wood still has to be cleaned if that is the job. Drying the crawl space is what keeps the cleaned wood from growing again.",
+      },
+      {
+        q: "Do you clean mold in Florence crawl spaces only?",
+        a: "Florence is the core. We also provide mold cleanup and restoration in the Pee Dee, Columbia, and Myrtle Beach.",
       },
     ],
     related: [],

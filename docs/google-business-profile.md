@@ -11,6 +11,7 @@ Google has no crawl space category. Categories describe the business. Each job b
 | Primary | Waterproofing service | Crawl space encapsulation, crawl space repair, moisture control, vapor barrier, dehumidification, moisture monitoring, and mold evaluation |
 | Secondary | Foundation repair service | Foundation repair, floor joist repair, sill and framing repair, piers and posts, and sagging floors |
 | Secondary | Drainage service | Interior crawl space drainage, sump pumps, basins, and discharge lines |
+| Secondary | Water damage and restoration | Mold cleanup and restoration |
 
 If the dashboard does not show "Foundation repair service," choose the foundation category whose name includes repair or contractor.
 
@@ -42,10 +43,14 @@ Wall insulation is part of encapsulation, offered where appropriate. It does not
 - Sump pump installation
 - Sump basin and discharge
 
+### Water damage and restoration
+
+- Mold cleanup and restoration
+
+Mold and moisture evaluation stays a waterproofing service. Cleanup is the separate restoration service.
+
 ## Categories to leave off
 
 - Insulation contractor. Insulation is only included with encapsulation when the crawl space needs it.
-- Water damage restoration service. The company does planned moisture protection and repair, not emergency flood restoration.
-- Mold remediation. The current site evaluates visible growth and corrects the moisture that caused it. That is a waterproofing service, not a mold-remediation company.
 - Structural engineer. That is a licensed profession.
 - General contractor. Too broad to match these searches.

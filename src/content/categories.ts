@@ -12,7 +12,7 @@ import { SERVICES, getService, type Service } from "./services";
  */
 
 export type Hub = {
-  id: "waterproofing" | "drainage" | "foundation";
+  id: "waterproofing" | "drainage" | "foundation" | "restoration";
   label: string;
   navLabel: string;
   href: string;
@@ -104,6 +104,30 @@ export const HUBS: readonly Hub[] = [
         "Foundation repair services cover the structure under a Florence house: the foundation itself, the joists and girders, the piers and posts, the sill and rim framing, and a floor that sags because that structure moved. Waterproofing keeps a crawl space dry. Drainage moves liquid water out. Neither one lifts a floor or replaces a rotten joist. Those repairs live here, each as its own service.",
         "The houses are pier homes and brick ranches on crawl spaces. Decades of humid air, a missing ground cover, and the occasional storm take the strength out of the lumber and the mortar. The floor eases down until a door drags or a hallway dips.",
         "We name the member that failed. A settled pier, a soft sill, and a cracked joist are different repairs, and a low floor is not automatically all three. Drying the crawl space is recommended when damp wood is why the structure failed, and that recommendation stays with waterproofing services on its own page.",
+      ],
+    },
+  },
+  {
+    id: "restoration",
+    label: "Water damage and restoration",
+    navLabel: "Water Damage",
+    href: "/service-category/water-damage-restoration",
+    description:
+      "Water damage and restoration for Florence crawl spaces, including mold cleanup and restoration after water or growth has already damaged the space.",
+    gbpName: "Water damage and restoration",
+    serviceSlugs: ["mold-cleanup-and-restoration"],
+    page: {
+      slug: "water-damage-restoration",
+      metaTitle: "Water Damage and Restoration in Florence, SC",
+      metaDescription:
+        "Water damage and restoration in Florence, SC. Mold cleanup and restoration for crawl spaces after water or growth has already damaged the wood and the space.",
+      h1: "Water Damage and Restoration in Florence, SC",
+      h2: "Water Damage and Restoration",
+      lede: "Clean and restore a crawl space after water or mold has already changed the wood and the air under the house.",
+      intro: [
+        "Water damage and restoration is the category for a Florence crawl space that has already been wet or moldy, not only for keeping the next season dry. Waterproofing slows vapor and humidity. Drainage moves standing water out. This category covers the cleanup and restoration that follows when water or growth has already marked the wood, the soil, and the air under the house.",
+        "The service in this category is mold cleanup and restoration. We clean growth and residue from the framing and the crawl space surfaces, then restore the space so it can stay in use. Drying the crawl space, closing vents, or repairing soft wood still belong to their own services when the inspection shows that work is also needed.",
+        "Florence summers keep crawl spaces humid, and a storm can leave water under a house that was dry the week before. Homes near Timrod Park and out toward Quinby show the same pattern: damp wood, a musty first floor, and growth that returns if the moisture is left in place. Cleanup is scoped to what we find. It is not sold as a substitute for drainage or encapsulation.",
       ],
     },
   },
